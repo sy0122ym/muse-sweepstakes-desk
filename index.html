@@ -219,6 +219,7 @@
 "use strict";
 const ISSUE_NEW = "https://github.com/sy0122ym/muse-sweepstakes/issues/new";
 const LS_KEY = "muse-sw-reviewed-v1";
+const REVIEW_KEY_LS = "muse-sw-review-key";
 let DATA = null;
 
 const $ = id => document.getElementById(id);
@@ -233,6 +234,17 @@ function loadReviewed(){
 }
 function saveReviewed(m){
   try{ localStorage.setItem(LS_KEY, JSON.stringify(m)); }catch(e){}
+}
+
+/* ---- ワンタップ記録の合言葉（/api/review の認証用） ---- */
+function getReviewKey(){
+  try{ return localStorage.getItem(REVIEW_KEY_LS) || ""; }catch(e){ return ""; }
+}
+function saveReviewKey(k){
+  try{ localStorage.setItem(REVIEW_KEY_LS, k); }catch(e){}
+}
+function clearReviewKey(){
+  try{ localStorage.removeItem(REVIEW_KEY_LS); }catch(e){}
 }
 function pendingIds(){
   return DATA && Array.isArray(DATA.approval_queue)
@@ -362,10 +374,7 @@ function renderSources(){
           +'</td><td data-label="発見">'+esc(s.campaigns_found_total)+'</td><td data-label="直近エラー">'+esc(s.last_error_summary)+"</td></tr>";
       }).join("") + "</tbody></table>";
 
-  const st = DATA.settings || {};
   let sys = "";
-  sys += "<p>緊急停止: " + (st.emergency_stop ? badge("停止中","bad") : badge("OFF（稼働可）","ok")) + "</p>";
-  sys += "<p>収集: " + (st.discovery_enabled ? badge("有効","ok") : badge("無効","bad")) + "</p>";
   const errs = DATA.sources.filter(s => s.last_error_summary);
   sys += errs.length
     ? "<p>直近エラー:</p>" + errs.map(s => "<p>・"+esc(s.source_name)+"："+esc(s.last_error_summary)
@@ -390,7 +399,10 @@ function renderOps(){
     + "<tr><td>AI分析スキップ件数</td><td>"+esc(t.ai_skipped_count)+"</td></tr>"
     + "<tr><td>推定トークン消費量</td><td>"+esc(t.estimated_tokens)+"</td></tr>"
     + "<tr><td>実測トークン消費量</td><td>"+measured+"</td></tr>"
+    + (DATA.token_info
+      ? "<tr><td>認証トークン期限（"+esc(DATA.token_info.name)+"）</td><td>"+esc(DATA.token_info.expires_at)+"</td></tr>" : "")
     + "</tbody></table>"
+    + (t.aggregation_note ? '<p class="note">'+esc(t.aggregation_note)+"</p>" : "")
     + ((t.recent_days||[]).length
       ? '<p class="note">日次推移（直近）: ' + t.recent_days.map(d =>
           esc(d.date)+": AI "+esc(d.ai_calls)+"回 / ルール "+esc(d.rule_based_count)
@@ -495,13 +507,30 @@ async function handleReview(btn){
   btns.forEach(b => { b.disabled = true; });
   const errBox = card ? card.querySelector("[data-err-for]") : null;
   if(errBox) errBox.textContent = "";
+  // 合言葉が未保存なら入力を求める（キャンセル時は記録しない）
+  let reviewKey = getReviewKey();
+  if(!reviewKey){
+    reviewKey = window.prompt("ワンタップ記録用の合言葉を入力してください") || "";
+    if(!reviewKey){
+      btns.forEach(b => { b.disabled = false; });
+      if(errBox) errBox.textContent = "合言葉が未入力のため記録できませんでした。";
+      return;
+    }
+    saveReviewKey(reviewKey);
+  }
   try{
     const res = await fetch("/api/review", {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", "X-Review-Key": reviewKey },
       body: JSON.stringify({ campaign_id: cid, action }),
     });
     if(res.ok){ markRecorded(cid, action, "api"); return; }
+    if(res.status === 401){
+      clearReviewKey();
+      btns.forEach(b => { b.disabled = false; });
+      if(errBox) errBox.textContent = "合言葉が違うようです。もう一度押すと入力し直せます。";
+      return;
+    }
     if(res.status === 503 || res.status === 404){
       // ワンタップ記録が未設定・未配置の場合は従来方式にフォールバック
       const c = (DATA.campaigns || []).find(x => x.campaign_id === cid);

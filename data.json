@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T13:33:27+09:00",
+ "generated_at": "2026-12-21T14:28:00+09:00",
  "mode": "prod",
  "kpi": {
   "date": "2026-12-21",
@@ -112,7 +112,7 @@
    "platform": "web",
    "prize_name": null,
    "prize_value_jpy": null,
-   "prize_genre": "食品・飲料",
+   "prize_genre": "未分類",
    "winners_count": null,
    "period_start": null,
    "deadline_at": null,
@@ -1617,17 +1617,6 @@
    "last_error_summary": null
   }
  ],
- "settings": {
-  "emergency_stop": false,
-  "discovery_enabled": true,
-  "platform_stop": {
-   "web": false,
-   "maker": false,
-   "questionnaire": false,
-   "x": false,
-   "instagram": false
-  }
- },
  "token_metrics": {
   "generated_at": "2026-12-21T12:48:41+09:00",
   "date": "2026-12-21",
@@ -1638,6 +1627,7 @@
   "estimated_tokens": 0,
   "measured_tokens": null,
   "measured_tokens_note": "取得不可（パイプライン内にAI呼び出しがなく、実測する手段がない）",
+  "aggregation_note": "注記：上表の件数は最新実行時点のスナップショット値です。日次累計とは集計粒度が異なるため、単純比較はできません（日次推移は下記を参照）。",
   "recent_days": [
    {
     "date": "2026-12-21",
@@ -1650,6 +1640,10 @@
     "runs": 4
    }
   ]
+ },
+ "token_info": {
+  "name": "muse-sweepstakes-desk",
+  "expires_at": "2027-12-21"
  },
  "prize_summary": {
   "total": 0
