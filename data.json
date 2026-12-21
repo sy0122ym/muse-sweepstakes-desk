@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T14:28:00+09:00",
+ "generated_at": "2026-12-21T14:31:48+09:00",
  "mode": "prod",
  "kpi": {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T12:48:41+09:00",
+  "generated_at": "2026-12-21T14:30:26+09:00",
   "new_discovered_today": 15,
   "campaigns_total": 15,
   "valid_campaigns": 15,
-  "duplicate_excluded_total": 0,
+  "duplicate_excluded_total": 15,
   "duplicate_by_reason": {
-   "url": 0,
+   "url": 15,
    "composite": 0
   },
   "deadline_buckets": {
@@ -103,7 +103,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.suntory.co.jp/group/sbs/terms/",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T12:36:01+09:00"
+   "last_seen_at": "2026-12-21T14:30:03+09:00"
   },
   {
    "campaign_id": "SW-0002",
@@ -178,7 +178,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://channel.panasonic.com/jp/terms-of-use",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T12:36:01+09:00"
+   "last_seen_at": "2026-12-21T14:30:03+09:00"
   },
   {
    "campaign_id": "SW-0003",
@@ -253,7 +253,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://corporate.jp.sharp/policy-j.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T12:36:01+09:00"
+   "last_seen_at": "2026-12-21T14:30:03+09:00"
   },
   {
    "campaign_id": "SW-0004",
@@ -322,7 +322,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.sej.co.jp/rule_en.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T12:36:01+09:00"
+   "last_seen_at": "2026-12-21T14:30:03+09:00"
   },
   {
    "campaign_id": "SW-0005",
@@ -391,7 +391,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.sej.co.jp/rule_en.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T12:36:01+09:00"
+   "last_seen_at": "2026-12-21T14:30:03+09:00"
   },
   {
    "campaign_id": "SW-0006",
@@ -460,7 +460,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.sej.co.jp/rule_en.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T12:36:01+09:00"
+   "last_seen_at": "2026-12-21T14:30:03+09:00"
   },
   {
    "campaign_id": "SW-0007",
@@ -529,7 +529,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T12:36:01+09:00"
+   "last_seen_at": "2026-12-21T14:30:03+09:00"
   },
   {
    "campaign_id": "SW-0008",
@@ -598,7 +598,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T12:36:01+09:00"
+   "last_seen_at": "2026-12-21T14:30:03+09:00"
   },
   {
    "campaign_id": "SW-0009",
@@ -667,7 +667,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T12:36:01+09:00"
+   "last_seen_at": "2026-12-21T14:30:03+09:00"
   },
   {
    "campaign_id": "SW-0010",
@@ -736,7 +736,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T12:36:01+09:00"
+   "last_seen_at": "2026-12-21T14:30:03+09:00"
   },
   {
    "campaign_id": "SW-0011",
@@ -805,7 +805,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T12:36:01+09:00"
+   "last_seen_at": "2026-12-21T14:30:03+09:00"
   },
   {
    "campaign_id": "SW-0012",
@@ -874,7 +874,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T12:36:01+09:00"
+   "last_seen_at": "2026-12-21T14:30:03+09:00"
   },
   {
    "campaign_id": "SW-0013",
@@ -943,7 +943,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T12:36:01+09:00"
+   "last_seen_at": "2026-12-21T14:30:03+09:00"
   },
   {
    "campaign_id": "SW-0014",
@@ -1012,7 +1012,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T12:36:01+09:00"
+   "last_seen_at": "2026-12-21T14:30:03+09:00"
   },
   {
    "campaign_id": "SW-0015",
@@ -1081,236 +1081,10 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.nintendo.com/jp/about_hp.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T12:36:01+09:00"
+   "last_seen_at": "2026-12-21T14:30:03+09:00"
   }
  ],
- "approval_queue": [
-  {
-   "campaign_id": "SW-0001",
-   "status": "PENDING",
-   "state": "REVIEW_REQUIRED",
-   "title": "僕も！私も！みんなで ワクワクパーティーしよう！サントリー×『ドラゴンクエストモンスターズ4』コラボキャンペーンを実施！",
-   "url": "https://www.suntory.co.jp/softdrink/news/pr/article/2026/SBF1751.html?rss=0000000029",
-   "reasons": [
-    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
-   ],
-   "required_action": "規約・条件を確認し、応募可否を判断する",
-   "source_terms_status": "READ_ONLY",
-   "source_terms_url": "https://www.suntory.co.jp/group/sbs/terms/",
-   "score_total": 10,
-   "queued_at": "2026-12-21T12:36:15+09:00"
-  },
-  {
-   "campaign_id": "SW-0002",
-   "status": "PENDING",
-   "state": "REVIEW_REQUIRED",
-   "title": "パナソニック、キリンビバレッジと女性の健康領域における取り組みを開始 ～開発中の飲料と「RizMo」の職域での相互モニターを実施～",
-   "url": "https://news.panasonic.com/jp/topics/206999",
-   "reasons": [
-    "応募URLが情報源サイトの別ホストへ誘導している"
-   ],
-   "required_action": "規約・条件を確認し、応募可否を判断する",
-   "source_terms_status": "READ_ONLY",
-   "source_terms_url": "https://channel.panasonic.com/jp/terms-of-use",
-   "score_total": 10,
-   "queued_at": "2026-12-21T12:36:15+09:00"
-  },
-  {
-   "campaign_id": "SW-0003",
-   "status": "PENDING",
-   "state": "REVIEW_REQUIRED",
-   "title": "東京都が実施する「TOKYO眠り方改革キャンペーン」に協賛",
-   "url": "http://corporate.jp.sharp/news/261126-b.html",
-   "reasons": [
-    "応募URLが情報源サイトの別ホストへ誘導している"
-   ],
-   "required_action": "規約・条件を確認し、応募可否を判断する",
-   "source_terms_status": "READ_ONLY",
-   "source_terms_url": "https://corporate.jp.sharp/policy-j.html",
-   "score_total": 10,
-   "queued_at": "2026-12-21T12:36:15+09:00"
-  },
-  {
-   "campaign_id": "SW-0004",
-   "status": "PENDING",
-   "state": "REVIEW_REQUIRED",
-   "title": "大人気「ちいかわ」コラボや、豪華海鮮恵方巻も登場！セブン-イレブンの恵方巻が12月21日（月）から予約開始 〜7NOW限定50円引きキャンペーンも実施〜",
-   "url": "https://www.sej.co.jp/company/news_release/news/2026/202612151100.html",
-   "reasons": [
-    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
-   ],
-   "required_action": "規約・条件を確認し、応募可否を判断する",
-   "source_terms_status": "READ_ONLY",
-   "source_terms_url": "https://www.sej.co.jp/rule_en.html",
-   "score_total": 10,
-   "queued_at": "2026-12-21T12:36:15+09:00"
-  },
-  {
-   "campaign_id": "SW-0005",
-   "status": "PENDING",
-   "state": "REVIEW_REQUIRED",
-   "title": "『欲望のままに 背徳メシフェア』第2弾は“チーズ”が主役！ チーズを使ったおむすびやパスタなどを12月15日（火）より順次発売 〜第1弾商品も好評販売中！セット購入でお得なキャンペーンも～",
-   "url": "https://www.sej.co.jp/company/news_release/news/2026/202612081000.html",
-   "reasons": [
-    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
-   ],
-   "required_action": "規約・条件を確認し、応募可否を判断する",
-   "source_terms_status": "READ_ONLY",
-   "source_terms_url": "https://www.sej.co.jp/rule_en.html",
-   "score_total": 10,
-   "queued_at": "2026-12-21T12:36:15+09:00"
-  },
-  {
-   "campaign_id": "SW-0006",
-   "status": "PENDING",
-   "state": "REVIEW_REQUIRED",
-   "title": "『欲望のままに 背徳メシフェア』を12月8日（火）より開催 にんにくやチーズ使用でガッツリ満足感のある全16品が登場！ 〜対象のカップ焼きそばとおにぎり・寿司の同時購入で150円引きのキャンペーンも実施～",
-   "url": "https://www.sej.co.jp/company/news_release/news/2026/202612011000.html",
-   "reasons": [
-    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
-   ],
-   "required_action": "規約・条件を確認し、応募可否を判断する",
-   "source_terms_status": "READ_ONLY",
-   "source_terms_url": "https://www.sej.co.jp/rule_en.html",
-   "score_total": 10,
-   "queued_at": "2026-12-21T12:36:15+09:00"
-  },
-  {
-   "campaign_id": "SW-0007",
-   "status": "PENDING",
-   "state": "REVIEW_REQUIRED",
-   "title": "エンタメ・キャンペーン一覧",
-   "url": "https://www.lawson.co.jp/campaign/index.html",
-   "reasons": [
-    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
-   ],
-   "required_action": "規約・条件を確認し、応募可否を判断する",
-   "source_terms_status": "READ_ONLY",
-   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
-   "score_total": 10,
-   "queued_at": "2026-12-21T12:36:15+09:00"
-  },
-  {
-   "campaign_id": "SW-0008",
-   "status": "PENDING",
-   "state": "REVIEW_REQUIRED",
-   "title": "Mrs. GREEN APPLE キャンペーン",
-   "url": "https://www.lawson.co.jp/lab/campaign/mrsgreenapple/",
-   "reasons": [
-    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
-   ],
-   "required_action": "規約・条件を確認し、応募可否を判断する",
-   "source_terms_status": "READ_ONLY",
-   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
-   "score_total": 10,
-   "queued_at": "2026-12-21T12:36:15+09:00"
-  },
-  {
-   "campaign_id": "SW-0009",
-   "status": "PENDING",
-   "state": "REVIEW_REQUIRED",
-   "title": "Fate/Grand Order キャンペーン",
-   "url": "https://www.lawson.co.jp/lab/campaign/fate_go/",
-   "reasons": [
-    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
-   ],
-   "required_action": "規約・条件を確認し、応募可否を判断する",
-   "source_terms_status": "READ_ONLY",
-   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
-   "score_total": 10,
-   "queued_at": "2026-12-21T12:36:15+09:00"
-  },
-  {
-   "campaign_id": "SW-0010",
-   "status": "PENDING",
-   "state": "REVIEW_REQUIRED",
-   "title": "『崩壊：スターレイル』キャンペーン",
-   "url": "https://www.lawson.co.jp/lab/campaign/thf2026/",
-   "reasons": [
-    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
-   ],
-   "required_action": "規約・条件を確認し、応募可否を判断する",
-   "source_terms_status": "READ_ONLY",
-   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
-   "score_total": 10,
-   "queued_at": "2026-12-21T12:36:15+09:00"
-  },
-  {
-   "campaign_id": "SW-0011",
-   "status": "PENDING",
-   "state": "REVIEW_REQUIRED",
-   "title": "「学園アイドルマスター」キャンペーン",
-   "url": "https://www.lawson.co.jp/lab/campaign/gkmas/",
-   "reasons": [
-    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
-   ],
-   "required_action": "規約・条件を確認し、応募可否を判断する",
-   "source_terms_status": "READ_ONLY",
-   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
-   "score_total": 10,
-   "queued_at": "2026-12-21T12:36:15+09:00"
-  },
-  {
-   "campaign_id": "SW-0012",
-   "status": "PENDING",
-   "state": "REVIEW_REQUIRED",
-   "title": "[予告]『鳴潮』キャンペーン",
-   "url": "https://www.lawson.co.jp/lab/campaign/wutheringwaves/",
-   "reasons": [
-    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
-   ],
-   "required_action": "規約・条件を確認し、応募可否を判断する",
-   "source_terms_status": "READ_ONLY",
-   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
-   "score_total": 10,
-   "queued_at": "2026-12-21T12:36:15+09:00"
-  },
-  {
-   "campaign_id": "SW-0013",
-   "status": "PENDING",
-   "state": "REVIEW_REQUIRED",
-   "title": "[予告]超特急キャンペーン",
-   "url": "https://www.lawson.co.jp/lab/campaign/bullettrain/",
-   "reasons": [
-    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
-   ],
-   "required_action": "規約・条件を確認し、応募可否を判断する",
-   "source_terms_status": "READ_ONLY",
-   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
-   "score_total": 10,
-   "queued_at": "2026-12-21T12:36:15+09:00"
-  },
-  {
-   "campaign_id": "SW-0014",
-   "status": "PENDING",
-   "state": "REVIEW_REQUIRED",
-   "title": "エンタメ・キャンペーン",
-   "url": "https://www.lawson.co.jp/campaign/",
-   "reasons": [
-    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
-   ],
-   "required_action": "規約・条件を確認し、応募可否を判断する",
-   "source_terms_status": "READ_ONLY",
-   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
-   "score_total": 10,
-   "queued_at": "2026-12-21T12:36:15+09:00"
-  },
-  {
-   "campaign_id": "SW-0015",
-   "status": "PENDING",
-   "state": "REVIEW_REQUIRED",
-   "title": "『Pokémon LEGENDS Z-A』で、色違いのゼルネアスとイベルタルをプレゼント。ランクバトル「Z-A Battle Club」や『Nintendo Music』などの最新情報もご紹介。",
-   "url": "https://www.nintendo.com/jp/topics/article/ca66cb98-a7da-4203-8813-3b0c3e3eb5c9",
-   "reasons": [
-    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
-   ],
-   "required_action": "規約・条件を確認し、応募可否を判断する",
-   "source_terms_status": "READ_ONLY",
-   "source_terms_url": "https://www.nintendo.com/jp/about_hp.html",
-   "score_total": 10,
-   "queued_at": "2026-12-21T12:36:15+09:00"
-  }
- ],
+ "approval_queue": [],
  "sources": [
   {
    "source_id": "SRC-0001",
@@ -1321,13 +1095,13 @@
    "terms_url": "https://www.kagome.co.jp/info/siteguide.html",
    "enabled": true,
    "fetch_method": "BROWSER_OPEN",
-   "fetch_attempts_total": 1,
-   "fetch_success_total": 1,
+   "fetch_attempts_total": 2,
+   "fetch_success_total": 2,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 0,
-   "last_fetched_at": "2026-12-21T12:36:01+09:00",
-   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_fetched_at": "2026-12-21T14:30:03+09:00",
+   "last_success_at": "2026-12-21T14:30:03+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1359,13 +1133,13 @@
    "terms_url": "https://www.suntory.co.jp/group/sbs/terms/",
    "enabled": true,
    "fetch_method": "RSS",
-   "fetch_attempts_total": 1,
-   "fetch_success_total": 1,
+   "fetch_attempts_total": 2,
+   "fetch_success_total": 2,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 1,
-   "last_fetched_at": "2026-12-21T12:36:01+09:00",
-   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_fetched_at": "2026-12-21T14:30:03+09:00",
+   "last_success_at": "2026-12-21T14:30:03+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1378,13 +1152,13 @@
    "terms_url": "https://channel.panasonic.com/jp/terms-of-use",
    "enabled": true,
    "fetch_method": "RSS",
-   "fetch_attempts_total": 1,
-   "fetch_success_total": 1,
+   "fetch_attempts_total": 2,
+   "fetch_success_total": 2,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 1,
-   "last_fetched_at": "2026-12-21T12:36:01+09:00",
-   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_fetched_at": "2026-12-21T14:30:03+09:00",
+   "last_success_at": "2026-12-21T14:30:03+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1397,13 +1171,13 @@
    "terms_url": "https://corporate.jp.sharp/policy-j.html",
    "enabled": true,
    "fetch_method": "RSS",
-   "fetch_attempts_total": 1,
-   "fetch_success_total": 1,
+   "fetch_attempts_total": 2,
+   "fetch_success_total": 2,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 1,
-   "last_fetched_at": "2026-12-21T12:36:01+09:00",
-   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_fetched_at": "2026-12-21T14:30:03+09:00",
+   "last_success_at": "2026-12-21T14:30:03+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1416,13 +1190,13 @@
    "terms_url": "https://www.shiseido.co.jp/beautykey/term_of_use/",
    "enabled": true,
    "fetch_method": "BROWSER_OPEN",
-   "fetch_attempts_total": 1,
-   "fetch_success_total": 1,
+   "fetch_attempts_total": 2,
+   "fetch_success_total": 2,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 0,
-   "last_fetched_at": "2026-12-21T12:36:01+09:00",
-   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_fetched_at": "2026-12-21T14:30:03+09:00",
+   "last_success_at": "2026-12-21T14:30:03+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1435,13 +1209,13 @@
    "terms_url": "https://www.kao.com/jp/terms-of-use/",
    "enabled": true,
    "fetch_method": "BROWSER_OPEN",
-   "fetch_attempts_total": 1,
-   "fetch_success_total": 1,
+   "fetch_attempts_total": 2,
+   "fetch_success_total": 2,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 0,
-   "last_fetched_at": "2026-12-21T12:36:01+09:00",
-   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_fetched_at": "2026-12-21T14:30:03+09:00",
+   "last_success_at": "2026-12-21T14:30:03+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1454,13 +1228,13 @@
    "terms_url": "https://www.sej.co.jp/rule_en.html",
    "enabled": true,
    "fetch_method": "RSS",
-   "fetch_attempts_total": 1,
-   "fetch_success_total": 1,
+   "fetch_attempts_total": 2,
+   "fetch_success_total": 2,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 3,
-   "last_fetched_at": "2026-12-21T12:36:01+09:00",
-   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_fetched_at": "2026-12-21T14:30:03+09:00",
+   "last_success_at": "2026-12-21T14:30:03+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1473,13 +1247,13 @@
    "terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "enabled": true,
    "fetch_method": "BROWSER_OPEN",
-   "fetch_attempts_total": 1,
-   "fetch_success_total": 1,
+   "fetch_attempts_total": 2,
+   "fetch_success_total": 2,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 8,
-   "last_fetched_at": "2026-12-21T12:36:01+09:00",
-   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_fetched_at": "2026-12-21T14:30:03+09:00",
+   "last_success_at": "2026-12-21T14:30:03+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1549,14 +1323,14 @@
    "terms_url": "https://www.jal.co.jp/jp/ja/footer/policy/",
    "enabled": true,
    "fetch_method": "BROWSER_OPEN",
-   "fetch_attempts_total": 1,
+   "fetch_attempts_total": 2,
    "fetch_success_total": 0,
    "success_rate_total": 0.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 0,
-   "last_fetched_at": "2026-12-21T12:36:01+09:00",
+   "last_fetched_at": "2026-12-21T14:30:03+09:00",
    "last_success_at": null,
-   "last_error_at": "2026-12-21T12:36:01+09:00",
+   "last_error_at": "2026-12-21T14:30:03+09:00",
    "last_error_summary": "HTTP Error 403: Forbidden"
   },
   {
@@ -1568,13 +1342,13 @@
    "terms_url": "https://www.nintendo.com/jp/about_hp.html",
    "enabled": true,
    "fetch_method": "RSS",
-   "fetch_attempts_total": 1,
-   "fetch_success_total": 1,
+   "fetch_attempts_total": 2,
+   "fetch_success_total": 2,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 1,
-   "last_fetched_at": "2026-12-21T12:36:01+09:00",
-   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_fetched_at": "2026-12-21T14:30:03+09:00",
+   "last_success_at": "2026-12-21T14:30:03+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1618,11 +1392,11 @@
   }
  ],
  "token_metrics": {
-  "generated_at": "2026-12-21T12:48:41+09:00",
+  "generated_at": "2026-12-21T14:30:26+09:00",
   "date": "2026-12-21",
   "ai_calls": 0,
   "ai_analyzed_count": 0,
-  "rule_based_count": 0,
+  "rule_based_count": 15,
   "ai_skipped_count": 29,
   "estimated_tokens": 0,
   "measured_tokens": null,
@@ -1633,11 +1407,11 @@
     "date": "2026-12-21",
     "ai_calls": 0,
     "ai_analyzed_count": 0,
-    "rule_based_count": 29,
-    "ai_skipped_count": 29,
+    "rule_based_count": 44,
+    "ai_skipped_count": 58,
     "estimated_tokens": 0,
     "measured_tokens": null,
-    "runs": 4
+    "runs": 7
    }
   ]
  },
@@ -1656,7 +1430,7 @@
    "icon": "assets/agent-analyst.png",
    "status": "awaiting",
    "status_icon": "assets/agent-awaiting.png",
-   "last_run_at": "2026-12-21T12:48:41+09:00",
+   "last_run_at": "2026-12-21T14:30:26+09:00",
    "processed": 15,
    "has_error": false,
    "summary": "累計15件・今日の新着15件・確認待ち15件"
@@ -1668,10 +1442,10 @@
    "icon": "assets/agent-searcher.png",
    "status": "error",
    "status_icon": "assets/agent-error.png",
-   "last_run_at": "2026-12-21T12:36:01+09:00",
-   "processed": 15,
+   "last_run_at": "2026-12-21T14:30:03+09:00",
+   "processed": 0,
    "has_error": true,
-   "summary": "新規15件・重複0件・巡回10件・エラー1件"
+   "summary": "新規0件・重複15件・巡回10件・エラー1件"
   },
   {
    "role_id": "thinker",
@@ -1680,7 +1454,7 @@
    "icon": "assets/agent-thinker.png",
    "status": "done",
    "status_icon": "assets/agent-done.png",
-   "last_run_at": "2026-12-21T12:48:41+09:00",
+   "last_run_at": "2026-12-21T14:30:26+09:00",
    "processed": 15,
    "has_error": false,
    "summary": "判定15件（変更なしスキップ15件）・確認待ち15件"
@@ -1692,7 +1466,7 @@
    "icon": "assets/agent-checker.png",
    "status": "error",
    "status_icon": "assets/agent-error.png",
-   "last_run_at": "2026-12-21T12:48:40+09:00",
+   "last_run_at": "2026-12-21T14:30:18+09:00",
    "processed": 15,
    "has_error": true,
    "summary": "処理15件・抽出0件・変更なしスキップ14件・取得エラー1件"
@@ -1704,10 +1478,10 @@
    "icon": "assets/agent-writer.png",
    "status": "done",
    "status_icon": "assets/agent-done.png",
-   "last_run_at": "2026-12-21T12:47:55+09:00",
-   "processed": 1,
+   "last_run_at": "2026-12-21T14:30:03+09:00",
+   "processed": 2,
    "has_error": false,
-   "summary": "バックアップ1世代（最新: 2026-12-21_1247）・エラー記録3件"
+   "summary": "バックアップ2世代（最新: 2026-12-21_1430）・エラー記録5件"
   }
  ]
 }
