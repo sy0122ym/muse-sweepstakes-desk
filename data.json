@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T13:32:00+09:00",
+ "generated_at": "2026-12-21T13:33:27+09:00",
  "mode": "prod",
  "kpi": {
   "date": "2026-12-21",
@@ -1653,5 +1653,67 @@
  },
  "prize_summary": {
   "total": 0
- }
+ },
+ "team": [
+  {
+   "role_id": "manager",
+   "name": "統括",
+   "module": "cycle / KPI集計",
+   "icon": "assets/agent-analyst.png",
+   "status": "awaiting",
+   "status_icon": "assets/agent-awaiting.png",
+   "last_run_at": "2026-12-21T12:48:41+09:00",
+   "processed": 15,
+   "has_error": false,
+   "summary": "累計15件・今日の新着15件・確認待ち15件"
+  },
+  {
+   "role_id": "searcher",
+   "name": "収集係",
+   "module": "discovery",
+   "icon": "assets/agent-searcher.png",
+   "status": "error",
+   "status_icon": "assets/agent-error.png",
+   "last_run_at": "2026-12-21T12:36:01+09:00",
+   "processed": 15,
+   "has_error": true,
+   "summary": "新規15件・重複0件・巡回10件・エラー1件"
+  },
+  {
+   "role_id": "thinker",
+   "name": "判定係",
+   "module": "intelligence",
+   "icon": "assets/agent-thinker.png",
+   "status": "done",
+   "status_icon": "assets/agent-done.png",
+   "last_run_at": "2026-12-21T12:48:41+09:00",
+   "processed": 15,
+   "has_error": false,
+   "summary": "判定15件（変更なしスキップ15件）・確認待ち15件"
+  },
+  {
+   "role_id": "checker",
+   "name": "品質係",
+   "module": "enrich",
+   "icon": "assets/agent-checker.png",
+   "status": "error",
+   "status_icon": "assets/agent-error.png",
+   "last_run_at": "2026-12-21T12:48:40+09:00",
+   "processed": 15,
+   "has_error": true,
+   "summary": "処理15件・抽出0件・変更なしスキップ14件・取得エラー1件"
+  },
+  {
+   "role_id": "writer",
+   "name": "記録係",
+   "module": "web_export / バックアップ",
+   "icon": "assets/agent-writer.png",
+   "status": "done",
+   "status_icon": "assets/agent-done.png",
+   "last_run_at": "2026-12-21T12:47:55+09:00",
+   "processed": 1,
+   "has_error": false,
+   "summary": "バックアップ1世代（最新: 2026-12-21_1247）・エラー記録3件"
+  }
+ ]
 }
