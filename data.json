@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T14:36:02+09:00",
+ "generated_at": "2026-12-21T14:40:08+09:00",
  "mode": "prod",
  "kpi": {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T14:35:52+09:00",
+  "generated_at": "2026-12-21T14:39:28+09:00",
   "new_discovered_today": 15,
   "campaigns_total": 15,
   "valid_campaigns": 15,
@@ -163,11 +163,7 @@
    ],
    "confidence": "low",
    "fraud_flags": [
-    {
-     "flag": "external_subdomain",
-     "severity": "weak",
-     "detail": "応募URLが情報源サイトの別ホストへ誘導している"
-    }
+    "応募URLが情報源サイトの別ホストへ誘導している"
    ],
    "quality_class": "NOT_A_CAMPAIGN",
    "quality_reasons": [
@@ -238,11 +234,7 @@
    ],
    "confidence": "low",
    "fraud_flags": [
-    {
-     "flag": "external_subdomain",
-     "severity": "weak",
-     "detail": "応募URLが情報源サイトの別ホストへ誘導している"
-    }
+    "応募URLが情報源サイトの別ホストへ誘導している"
    ],
    "quality_class": "NEWS_ONLY",
    "quality_reasons": [
@@ -540,17 +532,17 @@
    "prize_value_jpy": null,
    "prize_genre": "未取得",
    "winners_count": null,
-   "period_start": null,
-   "deadline_at": null,
-   "deadline_date_only": false,
-   "deadline_bucket": "UNKNOWN",
+   "period_start": "2026-12-15",
+   "deadline_at": "2027-01-04",
+   "deadline_date_only": true,
+   "deadline_bucket": "LATER",
    "entry_method": "未取得",
    "eligibility": "未取得",
    "terms_url": null,
    "url": "https://www.lawson.co.jp/lab/campaign/mrsgreenapple/",
    "status": "DISCOVERED",
    "state": "REVIEW_REQUIRED",
-   "score_total": 10,
+   "score_total": 20,
    "score_max": 100,
    "score_breakdown": {
     "prize_value": {
@@ -574,9 +566,9 @@
      "reason": "応募条件が未取得のため0点"
     },
     "deadline_leeway": {
-     "points": 0,
+     "points": 10,
      "max": 10,
-     "reason": "締切が未取得のため0点"
+     "reason": "締切まで7日超の余裕がある"
     },
     "organizer_trust": {
      "points": 10,
@@ -589,9 +581,9 @@
    ],
    "confidence": "low",
    "fraud_flags": [],
-   "quality_class": "CAMPAIGN_LIKELY",
+   "quality_class": "CAMPAIGN_CONFIRMED",
    "quality_reasons": [
-    "懸賞らしいキーワードはあるが応募方法・期間・導線が未確認"
+    "応募導線を確認: 締切・応募期間"
    ],
    "source_id": "SRC-0009",
    "source_name": "ローソン 公式サイト",
@@ -820,13 +812,13 @@
    "deadline_at": null,
    "deadline_date_only": false,
    "deadline_bucket": "UNKNOWN",
-   "entry_method": "未取得",
+   "entry_method": "購入・レシート",
    "eligibility": "未取得",
    "terms_url": null,
    "url": "https://www.lawson.co.jp/lab/campaign/wutheringwaves/",
    "status": "DISCOVERED",
    "state": "REVIEW_REQUIRED",
-   "score_total": 10,
+   "score_total": 15,
    "score_max": 100,
    "score_breakdown": {
     "prize_value": {
@@ -840,9 +832,9 @@
      "reason": "当選人数が未取得のため0点"
     },
     "entry_effort": {
-     "points": 0,
+     "points": 5,
      "max": 20,
-     "reason": "応募方法が未取得のため0点"
+     "reason": "購入・来店・郵送など手間が大きい応募方法"
     },
     "condition_simplicity": {
      "points": 0,
@@ -865,9 +857,9 @@
    ],
    "confidence": "low",
    "fraud_flags": [],
-   "quality_class": "CAMPAIGN_LIKELY",
+   "quality_class": "CAMPAIGN_CONFIRMED",
    "quality_reasons": [
-    "懸賞らしいキーワードはあるが応募方法・期間・導線が未確認"
+    "応募導線を確認: 応募方法"
    ],
    "source_id": "SRC-0009",
    "source_name": "ローソン 公式サイト",
@@ -1392,26 +1384,26 @@
   }
  ],
  "token_metrics": {
-  "generated_at": "2026-12-21T14:35:52+09:00",
+  "generated_at": "2026-12-21T14:39:28+09:00",
   "date": "2026-12-21",
   "ai_calls": 0,
   "ai_analyzed_count": 0,
-  "rule_based_count": 15,
-  "ai_skipped_count": 29,
+  "rule_based_count": 31,
+  "ai_skipped_count": 13,
   "estimated_tokens": 0,
   "measured_tokens": null,
-  "measured_tokens_note": "取得不可（パイプライン内にAI呼び出しがなく、実測する手段がない）",
+  "measured_tokens_note": "パイプライン内にAI呼び出しがなく、実測する手段がない",
   "aggregation_note": "注記：上表の件数は最新実行時点のスナップショット値です。日次累計とは集計粒度が異なるため、単純比較はできません（日次推移は下記を参照）。",
   "recent_days": [
    {
     "date": "2026-12-21",
     "ai_calls": 0,
     "ai_analyzed_count": 0,
-    "rule_based_count": 59,
-    "ai_skipped_count": 87,
+    "rule_based_count": 75,
+    "ai_skipped_count": 100,
     "estimated_tokens": 0,
     "measured_tokens": null,
-    "runs": 10
+    "runs": 12
    }
   ]
  },
@@ -1430,7 +1422,7 @@
    "icon": "assets/agent-analyst.png",
    "status": "done",
    "status_icon": "assets/agent-done.png",
-   "last_run_at": "2026-12-21T14:35:52+09:00",
+   "last_run_at": "2026-12-21T14:39:28+09:00",
    "processed": 15,
    "has_error": false,
    "summary": "累計15件・今日の新着15件・確認待ち0件"
@@ -1454,10 +1446,10 @@
    "icon": "assets/agent-thinker.png",
    "status": "done",
    "status_icon": "assets/agent-done.png",
-   "last_run_at": "2026-12-21T14:35:52+09:00",
+   "last_run_at": "2026-12-21T14:39:28+09:00",
    "processed": 15,
    "has_error": false,
-   "summary": "判定15件（変更なしスキップ15件）・確認待ち15件"
+   "summary": "判定15件（変更なしスキップ13件）・要確認15件"
   },
   {
    "role_id": "checker",
@@ -1466,10 +1458,10 @@
    "icon": "assets/agent-checker.png",
    "status": "error",
    "status_icon": "assets/agent-error.png",
-   "last_run_at": "2026-12-21T14:35:51+09:00",
+   "last_run_at": "2026-12-21T14:38:54+09:00",
    "processed": 15,
    "has_error": true,
-   "summary": "処理15件・抽出0件・変更なしスキップ14件・取得エラー1件"
+   "summary": "処理15件・抽出14件・変更なしスキップ0件・取得エラー1件"
   },
   {
    "role_id": "writer",
@@ -1478,10 +1470,10 @@
    "icon": "assets/agent-writer.png",
    "status": "done",
    "status_icon": "assets/agent-done.png",
-   "last_run_at": "2026-12-21T14:35:40+09:00",
-   "processed": 3,
+   "last_run_at": "2026-12-21T14:37:56+09:00",
+   "processed": 4,
    "has_error": false,
-   "summary": "バックアップ3世代（最新: 2026-12-21_1435）・エラー記録7件"
+   "summary": "バックアップ4世代（最新: terms-recheck-20261221）・エラー記録8件"
   }
  ]
 }

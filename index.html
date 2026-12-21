@@ -23,12 +23,17 @@
   .refresh{min-height:48px; padding:10px 16px; border:1px solid var(--blue);
     background:var(--blue-light); color:var(--blue-dark); border-radius:22px;
     font-size:15px; cursor:pointer; width:100%; margin-bottom:6px;}
-  /* 固定タブバー（横スクロールで全タブに届く。折り返して潰れない） */
+  /* 固定タブバー（狭幅では折り返して全タブを視認できるようにする） */
   .tabbar{position:sticky; top:0; z-index:60; background:var(--bg);
     padding:8px 0; margin-bottom:8px;}
   .tabs{display:flex; gap:8px; flex-wrap:nowrap; overflow-x:auto;
     -webkit-overflow-scrolling:touch; scrollbar-width:none;}
   .tabs::-webkit-scrollbar{display:none;}
+  /* 狭幅（640px以下）: 余白と文字を詰めて折り返し、5タブ全てを見せる */
+  @media (max-width:640px){
+    .tabs{flex-wrap:wrap; overflow-x:visible; gap:6px;}
+    .tab{padding:10px 10px; font-size:12px;}
+  }
   .tab{flex:0 0 auto; min-height:48px; padding:10px 16px; border:1px solid var(--blue);
     background:#fff; color:var(--blue-dark); border-radius:24px; font-size:14px;
     cursor:pointer; font-family:inherit; white-space:nowrap;
@@ -276,7 +281,7 @@ function qualityBadge(q){
 }
 function stateBadge(s){
   const map = {AUTO_ALLOWED:["自動応募候補","ok"], MANUAL_REQUIRED:["手動対応","warn"],
-    REVIEW_REQUIRED:["確認待ち","warn"], PROHIBITED:["禁止","bad"],
+    REVIEW_REQUIRED:["要確認（判定）","warn"], PROHIBITED:["禁止","bad"],
     INELIGIBLE:["対象外","gray"], EXPIRED:["期限切れ","gray"], DUPLICATE:["重複","gray"]};
   const m = map[s]; return m ? badge(m[0], m[1]) : badge(s || "未判定","gray");
 }
@@ -460,7 +465,8 @@ function campaignCard(c, withActions){
      + (Array.isArray(c.quality_reasons) && c.quality_reasons.length
         ? "（"+c.quality_reasons.map(esc).join("／")+"）" : "") + "</div>";
   if(Array.isArray(c.fraud_flags) && c.fraud_flags.length)
-    h += '<div class="row"><span class="k">注意フラグ</span>'+c.fraud_flags.map(esc).join("／")+"</div>";
+    h += '<div class="row"><span class="k">注意フラグ</span>'+c.fraud_flags.map(f => esc(
+      (f && typeof f === "object") ? (f.detail || f.flag || "") : f)).join("／")+"</div>";
   h += "</details>";
   if(withActions){
     const rec = loadReviewed()[c.campaign_id];
