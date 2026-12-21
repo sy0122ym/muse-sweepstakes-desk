@@ -73,6 +73,16 @@
   footer{max-width:1080px; margin:0 auto; padding:0 12px 24px;
     font-size:12px; color:var(--sub);}
   .hidden{display:none;}
+  .team{display:flex; flex-wrap:wrap; gap:10px;}
+  .member{flex:1 1 160px; max-width:220px; border:1px solid var(--line);
+    border-radius:10px; padding:10px; text-align:center; background:#fbfdff;}
+  .member .imgs{position:relative; display:inline-block;}
+  .member img.role{width:80px; height:auto; display:block;}
+  .member img.stat{position:absolute; right:-16px; bottom:0; width:40px; height:auto;}
+  .member .rname{font-weight:700; color:var(--blue-dark); margin-top:6px; font-size:15px;}
+  .member .rmod{font-size:12px; color:var(--sub);}
+  .member .rsum{font-size:12px; margin-top:6px; text-align:left;}
+  .member .rlast{font-size:12px; color:var(--sub); margin-top:4px;}
 </style>
 </head>
 <body>
@@ -90,6 +100,8 @@
   <div id="errorBox"></div>
 
   <div id="viewDash">
+    <section class="card"><h2>チーム</h2><div class="team" id="teamCards"></div>
+      <p class="note">状態アイコン: 完了／待機中／確認待ち／エラーを各メンバーの右下に表示しています。状態とサマリは台帳の実績ログから自動生成しています。</p></section>
     <section class="card"><h2>サマリー</h2><div class="kpis" id="kpis"></div></section>
     <section class="card"><h2>賞品ジャンル別</h2><div id="genreCounts"></div></section>
     <section class="card"><h2>品質分類の内訳</h2><div id="qualityCounts"></div></section>
@@ -156,7 +168,24 @@ function bucketLabel(b){
     LATER:"7日より先", EXPIRED:"期限切れ", UNKNOWN:"締切未取得"}[b] || b || "未取得";
 }
 
+function renderTeam(){
+  const team = DATA.team || [];
+  const statusLabel = {done:"完了", idle:"待機中", awaiting:"確認待ち", error:"エラー"};
+  const statusCls = {done:"ok", idle:"gray", awaiting:"warn", error:"bad"};
+  $("teamCards").innerHTML = team.length ? team.map(m =>
+    '<div class="member"><div class="imgs">'
+    + '<img class="role" src="'+esc(m.icon)+'" alt="'+esc(m.name)+'">'
+    + '<img class="stat" src="'+esc(m.status_icon)+'" alt="'+esc(statusLabel[m.status]||m.status)+'">'
+    + '</div><div class="rname">'+esc(m.name)+"</div>"
+    + '<div class="rmod">'+esc(m.module)+"</div>"
+    + "<div>"+badge(statusLabel[m.status]||m.status, statusCls[m.status]||"gray")+"</div>"
+    + '<div class="rsum">'+esc(m.summary)+"</div>"
+    + '<div class="rlast">最終実行: '+esc(m.last_run_at)+"</div></div>"
+  ).join("") : '<p class="empty">チーム情報がありません</p>';
+}
+
 function renderDashboard(){
+  renderTeam();
   const k = DATA.kpi || {};
   const urg = (k.deadline_urgent_24h||0) + (k.deadline_within_3d||0) + (k.deadline_within_7d||0);
   const cards = [
