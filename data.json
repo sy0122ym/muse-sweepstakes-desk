@@ -1,25 +1,25 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T14:40:08+09:00",
+ "generated_at": "2026-12-21T17:36:09+09:00",
  "mode": "prod",
  "kpi": {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T14:39:28+09:00",
+  "generated_at": "2026-12-21T17:36:00+09:00",
   "new_discovered_today": 15,
   "campaigns_total": 15,
   "valid_campaigns": 15,
-  "duplicate_excluded_total": 30,
+  "duplicate_excluded_total": 43,
   "duplicate_by_reason": {
-   "url": 30,
+   "url": 43,
    "composite": 0
   },
   "deadline_buckets": {
    "URGENT_24H": 0,
    "WITHIN_3D": 0,
    "WITHIN_7D": 0,
-   "LATER": 0,
+   "LATER": 3,
    "EXPIRED": 0,
-   "UNKNOWN": 15
+   "UNKNOWN": 12
   },
   "deadline_urgent_24h": 0,
   "deadline_within_3d": 0,
@@ -245,7 +245,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://corporate.jp.sharp/policy-j.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T14:35:40+09:00"
+   "last_seen_at": "2026-12-21T17:35:41+09:00"
   },
   {
    "campaign_id": "SW-0004",
@@ -255,7 +255,7 @@
    "prize_name": null,
    "prize_value_jpy": null,
    "prize_genre": "食品・飲料",
-   "winners_count": null,
+   "winners_count": 77,
    "period_start": null,
    "deadline_at": null,
    "deadline_date_only": false,
@@ -266,7 +266,7 @@
    "url": "https://www.sej.co.jp/company/news_release/news/2026/202612151100.html",
    "status": "DISCOVERED",
    "state": "REVIEW_REQUIRED",
-   "score_total": 10,
+   "score_total": 22,
    "score_max": 100,
    "score_breakdown": {
     "prize_value": {
@@ -275,9 +275,9 @@
      "reason": "賞品金額が未取得のため0点"
     },
     "winners_count": {
-     "points": 0,
+     "points": 12,
      "max": 20,
-     "reason": "当選人数が未取得のため0点"
+     "reason": "当選人数 77 名に基づく段階評価"
     },
     "entry_effort": {
      "points": 0,
@@ -314,7 +314,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.sej.co.jp/rule_en.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T14:35:40+09:00"
+   "last_seen_at": "2026-12-21T17:35:41+09:00"
   },
   {
    "campaign_id": "SW-0005",
@@ -324,7 +324,7 @@
    "prize_name": null,
    "prize_value_jpy": null,
    "prize_genre": "食品・飲料",
-   "winners_count": null,
+   "winners_count": 77,
    "period_start": "2026-12-17",
    "deadline_at": null,
    "deadline_date_only": false,
@@ -335,7 +335,7 @@
    "url": "https://www.sej.co.jp/company/news_release/news/2026/202612081000.html",
    "status": "DISCOVERED",
    "state": "REVIEW_REQUIRED",
-   "score_total": 15,
+   "score_total": 27,
    "score_max": 100,
    "score_breakdown": {
     "prize_value": {
@@ -344,9 +344,9 @@
      "reason": "賞品金額が未取得のため0点"
     },
     "winners_count": {
-     "points": 0,
+     "points": 12,
      "max": 20,
-     "reason": "当選人数が未取得のため0点"
+     "reason": "当選人数 77 名に基づく段階評価"
     },
     "entry_effort": {
      "points": 5,
@@ -383,7 +383,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.sej.co.jp/rule_en.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T14:35:40+09:00"
+   "last_seen_at": "2026-12-21T17:35:41+09:00"
   },
   {
    "campaign_id": "SW-0006",
@@ -393,7 +393,7 @@
    "prize_name": null,
    "prize_value_jpy": null,
    "prize_genre": "食品・飲料",
-   "winners_count": null,
+   "winners_count": 77,
    "period_start": "2026-12-17",
    "deadline_at": null,
    "deadline_date_only": false,
@@ -404,7 +404,7 @@
    "url": "https://www.sej.co.jp/company/news_release/news/2026/202612011000.html",
    "status": "DISCOVERED",
    "state": "REVIEW_REQUIRED",
-   "score_total": 15,
+   "score_total": 27,
    "score_max": 100,
    "score_breakdown": {
     "prize_value": {
@@ -413,9 +413,9 @@
      "reason": "賞品金額が未取得のため0点"
     },
     "winners_count": {
-     "points": 0,
+     "points": 12,
      "max": 20,
-     "reason": "当選人数が未取得のため0点"
+     "reason": "当選人数 77 名に基づく段階評価"
     },
     "entry_effort": {
      "points": 5,
@@ -452,80 +452,11 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.sej.co.jp/rule_en.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T14:35:40+09:00"
+   "last_seen_at": "2026-12-21T17:35:41+09:00"
   },
   {
    "campaign_id": "SW-0007",
    "title": "エンタメ・キャンペーン一覧",
-   "organizer": "ローソン",
-   "platform": "web",
-   "prize_name": null,
-   "prize_value_jpy": null,
-   "prize_genre": "未取得",
-   "winners_count": null,
-   "period_start": null,
-   "deadline_at": null,
-   "deadline_date_only": false,
-   "deadline_bucket": "UNKNOWN",
-   "entry_method": "未取得",
-   "eligibility": "未取得",
-   "terms_url": null,
-   "url": "https://www.lawson.co.jp/campaign/index.html",
-   "status": "DISCOVERED",
-   "state": "REVIEW_REQUIRED",
-   "score_total": 10,
-   "score_max": 100,
-   "score_breakdown": {
-    "prize_value": {
-     "points": 0,
-     "max": 25,
-     "reason": "賞品金額が未取得のため0点"
-    },
-    "winners_count": {
-     "points": 0,
-     "max": 20,
-     "reason": "当選人数が未取得のため0点"
-    },
-    "entry_effort": {
-     "points": 0,
-     "max": 20,
-     "reason": "応募方法が未取得のため0点"
-    },
-    "condition_simplicity": {
-     "points": 0,
-     "max": 15,
-     "reason": "応募条件が未取得のため0点"
-    },
-    "deadline_leeway": {
-     "points": 0,
-     "max": 10,
-     "reason": "締切が未取得のため0点"
-    },
-    "organizer_trust": {
-     "points": 10,
-     "max": 10,
-     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
-    }
-   },
-   "judgement_reasons": [
-    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
-   ],
-   "confidence": "low",
-   "fraud_flags": [],
-   "quality_class": "CAMPAIGN_LIKELY",
-   "quality_reasons": [
-    "懸賞らしいキーワードはあるが応募方法・期間・導線が未確認"
-   ],
-   "source_id": "SRC-0009",
-   "source_name": "ローソン 公式サイト",
-   "source_terms_status": "READ_ONLY",
-   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
-   "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T14:35:40+09:00"
-  },
-  {
-   "campaign_id": "SW-0008",
-   "title": "Mrs. GREEN APPLE キャンペーン",
    "organizer": "ローソン",
    "platform": "web",
    "prize_name": null,
@@ -539,7 +470,7 @@
    "entry_method": "未取得",
    "eligibility": "未取得",
    "terms_url": null,
-   "url": "https://www.lawson.co.jp/lab/campaign/mrsgreenapple/",
+   "url": "https://www.lawson.co.jp/campaign/index.html",
    "status": "DISCOVERED",
    "state": "REVIEW_REQUIRED",
    "score_total": 20,
@@ -590,7 +521,76 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T14:35:40+09:00"
+   "last_seen_at": "2026-12-21T17:35:41+09:00"
+  },
+  {
+   "campaign_id": "SW-0008",
+   "title": "Mrs. GREEN APPLE キャンペーン",
+   "organizer": "ローソン",
+   "platform": "web",
+   "prize_name": null,
+   "prize_value_jpy": null,
+   "prize_genre": "未取得",
+   "winners_count": 1,
+   "period_start": "2026-12-15",
+   "deadline_at": "2027-01-04",
+   "deadline_date_only": true,
+   "deadline_bucket": "LATER",
+   "entry_method": "未取得",
+   "eligibility": "未取得",
+   "terms_url": null,
+   "url": "https://www.lawson.co.jp/lab/campaign/mrsgreenapple/",
+   "status": "DISCOVERED",
+   "state": "REVIEW_REQUIRED",
+   "score_total": 28,
+   "score_max": 100,
+   "score_breakdown": {
+    "prize_value": {
+     "points": 0,
+     "max": 25,
+     "reason": "賞品金額が未取得のため0点"
+    },
+    "winners_count": {
+     "points": 8,
+     "max": 20,
+     "reason": "当選人数 1 名に基づく段階評価"
+    },
+    "entry_effort": {
+     "points": 0,
+     "max": 20,
+     "reason": "応募方法が未取得のため0点"
+    },
+    "condition_simplicity": {
+     "points": 0,
+     "max": 15,
+     "reason": "応募条件が未取得のため0点"
+    },
+    "deadline_leeway": {
+     "points": 10,
+     "max": 10,
+     "reason": "締切まで7日超の余裕がある"
+    },
+    "organizer_trust": {
+     "points": 10,
+     "max": 10,
+     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
+    }
+   },
+   "judgement_reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "confidence": "low",
+   "fraud_flags": [],
+   "quality_class": "CAMPAIGN_CONFIRMED",
+   "quality_reasons": [
+    "応募導線を確認: 締切・応募期間・応募導線リンク"
+   ],
+   "source_id": "SRC-0009",
+   "source_name": "ローソン 公式サイト",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "created_at": "2026-12-21T12:36:01+09:00",
+   "last_seen_at": "2026-12-21T17:35:41+09:00"
   },
   {
    "campaign_id": "SW-0009",
@@ -600,8 +600,8 @@
    "prize_name": null,
    "prize_value_jpy": null,
    "prize_genre": "未取得",
-   "winners_count": null,
-   "period_start": null,
+   "winners_count": 1,
+   "period_start": "2026-12-08",
    "deadline_at": null,
    "deadline_date_only": false,
    "deadline_bucket": "UNKNOWN",
@@ -611,7 +611,7 @@
    "url": "https://www.lawson.co.jp/lab/campaign/fate_go/",
    "status": "DISCOVERED",
    "state": "REVIEW_REQUIRED",
-   "score_total": 10,
+   "score_total": 18,
    "score_max": 100,
    "score_breakdown": {
     "prize_value": {
@@ -620,9 +620,9 @@
      "reason": "賞品金額が未取得のため0点"
     },
     "winners_count": {
-     "points": 0,
+     "points": 8,
      "max": 20,
-     "reason": "当選人数が未取得のため0点"
+     "reason": "当選人数 1 名に基づく段階評価"
     },
     "entry_effort": {
      "points": 0,
@@ -650,16 +650,16 @@
    ],
    "confidence": "low",
    "fraud_flags": [],
-   "quality_class": "CAMPAIGN_LIKELY",
+   "quality_class": "CAMPAIGN_CONFIRMED",
    "quality_reasons": [
-    "懸賞らしいキーワードはあるが応募方法・期間・導線が未確認"
+    "応募導線を確認: 応募期間・応募導線リンク"
    ],
    "source_id": "SRC-0009",
    "source_name": "ローソン 公式サイト",
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T14:35:40+09:00"
+   "last_seen_at": "2026-12-21T17:35:41+09:00"
   },
   {
    "campaign_id": "SW-0010",
@@ -669,8 +669,8 @@
    "prize_name": null,
    "prize_value_jpy": null,
    "prize_genre": "未取得",
-   "winners_count": null,
-   "period_start": null,
+   "winners_count": 1,
+   "period_start": "2026-11-24",
    "deadline_at": null,
    "deadline_date_only": false,
    "deadline_bucket": "UNKNOWN",
@@ -680,7 +680,7 @@
    "url": "https://www.lawson.co.jp/lab/campaign/thf2026/",
    "status": "DISCOVERED",
    "state": "REVIEW_REQUIRED",
-   "score_total": 10,
+   "score_total": 18,
    "score_max": 100,
    "score_breakdown": {
     "prize_value": {
@@ -689,9 +689,9 @@
      "reason": "賞品金額が未取得のため0点"
     },
     "winners_count": {
-     "points": 0,
+     "points": 8,
      "max": 20,
-     "reason": "当選人数が未取得のため0点"
+     "reason": "当選人数 1 名に基づく段階評価"
     },
     "entry_effort": {
      "points": 0,
@@ -719,16 +719,16 @@
    ],
    "confidence": "low",
    "fraud_flags": [],
-   "quality_class": "CAMPAIGN_LIKELY",
+   "quality_class": "CAMPAIGN_CONFIRMED",
    "quality_reasons": [
-    "懸賞らしいキーワードはあるが応募方法・期間・導線が未確認"
+    "応募導線を確認: 応募期間・応募導線リンク"
    ],
    "source_id": "SRC-0009",
    "source_name": "ローソン 公式サイト",
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T14:35:40+09:00"
+   "last_seen_at": "2026-12-21T17:35:41+09:00"
   },
   {
    "campaign_id": "SW-0011",
@@ -738,8 +738,8 @@
    "prize_name": null,
    "prize_value_jpy": null,
    "prize_genre": "未取得",
-   "winners_count": null,
-   "period_start": null,
+   "winners_count": 1,
+   "period_start": "2026-11-10",
    "deadline_at": null,
    "deadline_date_only": false,
    "deadline_bucket": "UNKNOWN",
@@ -749,7 +749,7 @@
    "url": "https://www.lawson.co.jp/lab/campaign/gkmas/",
    "status": "DISCOVERED",
    "state": "REVIEW_REQUIRED",
-   "score_total": 10,
+   "score_total": 18,
    "score_max": 100,
    "score_breakdown": {
     "prize_value": {
@@ -758,9 +758,9 @@
      "reason": "賞品金額が未取得のため0点"
     },
     "winners_count": {
-     "points": 0,
+     "points": 8,
      "max": 20,
-     "reason": "当選人数が未取得のため0点"
+     "reason": "当選人数 1 名に基づく段階評価"
     },
     "entry_effort": {
      "points": 0,
@@ -788,16 +788,16 @@
    ],
    "confidence": "low",
    "fraud_flags": [],
-   "quality_class": "CAMPAIGN_LIKELY",
+   "quality_class": "CAMPAIGN_CONFIRMED",
    "quality_reasons": [
-    "懸賞らしいキーワードはあるが応募方法・期間・導線が未確認"
+    "応募導線を確認: 応募期間・応募導線リンク"
    ],
    "source_id": "SRC-0009",
    "source_name": "ローソン 公式サイト",
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T14:35:40+09:00"
+   "last_seen_at": "2026-12-21T17:35:41+09:00"
   },
   {
    "campaign_id": "SW-0012",
@@ -807,8 +807,8 @@
    "prize_name": null,
    "prize_value_jpy": null,
    "prize_genre": "未取得",
-   "winners_count": null,
-   "period_start": null,
+   "winners_count": 1,
+   "period_start": "2027-01-18",
    "deadline_at": null,
    "deadline_date_only": false,
    "deadline_bucket": "UNKNOWN",
@@ -818,7 +818,7 @@
    "url": "https://www.lawson.co.jp/lab/campaign/wutheringwaves/",
    "status": "DISCOVERED",
    "state": "REVIEW_REQUIRED",
-   "score_total": 15,
+   "score_total": 23,
    "score_max": 100,
    "score_breakdown": {
     "prize_value": {
@@ -827,9 +827,9 @@
      "reason": "賞品金額が未取得のため0点"
     },
     "winners_count": {
-     "points": 0,
+     "points": 8,
      "max": 20,
-     "reason": "当選人数が未取得のため0点"
+     "reason": "当選人数 1 名に基づく段階評価"
     },
     "entry_effort": {
      "points": 5,
@@ -859,14 +859,14 @@
    "fraud_flags": [],
    "quality_class": "CAMPAIGN_CONFIRMED",
    "quality_reasons": [
-    "応募導線を確認: 応募方法"
+    "応募導線を確認: 応募方法・応募期間・応募導線リンク"
    ],
    "source_id": "SRC-0009",
    "source_name": "ローソン 公式サイト",
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T14:35:40+09:00"
+   "last_seen_at": "2026-12-21T17:35:41+09:00"
   },
   {
    "campaign_id": "SW-0013",
@@ -935,7 +935,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T14:35:40+09:00"
+   "last_seen_at": "2026-12-21T17:35:41+09:00"
   },
   {
    "campaign_id": "SW-0014",
@@ -946,17 +946,17 @@
    "prize_value_jpy": null,
    "prize_genre": "未取得",
    "winners_count": null,
-   "period_start": null,
-   "deadline_at": null,
-   "deadline_date_only": false,
-   "deadline_bucket": "UNKNOWN",
+   "period_start": "2026-12-15",
+   "deadline_at": "2027-01-04",
+   "deadline_date_only": true,
+   "deadline_bucket": "LATER",
    "entry_method": "未取得",
    "eligibility": "未取得",
    "terms_url": null,
    "url": "https://www.lawson.co.jp/campaign/",
    "status": "DISCOVERED",
    "state": "REVIEW_REQUIRED",
-   "score_total": 10,
+   "score_total": 20,
    "score_max": 100,
    "score_breakdown": {
     "prize_value": {
@@ -980,9 +980,9 @@
      "reason": "応募条件が未取得のため0点"
     },
     "deadline_leeway": {
-     "points": 0,
+     "points": 10,
      "max": 10,
-     "reason": "締切が未取得のため0点"
+     "reason": "締切まで7日超の余裕がある"
     },
     "organizer_trust": {
      "points": 10,
@@ -995,16 +995,16 @@
    ],
    "confidence": "low",
    "fraud_flags": [],
-   "quality_class": "CAMPAIGN_LIKELY",
+   "quality_class": "CAMPAIGN_CONFIRMED",
    "quality_reasons": [
-    "懸賞らしいキーワードはあるが応募方法・期間・導線が未確認"
+    "応募導線を確認: 締切・応募期間"
    ],
    "source_id": "SRC-0009",
    "source_name": "ローソン 公式サイト",
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T14:35:40+09:00"
+   "last_seen_at": "2026-12-21T17:35:41+09:00"
   },
   {
    "campaign_id": "SW-0015",
@@ -1073,7 +1073,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.nintendo.com/jp/about_hp.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-21T14:35:40+09:00"
+   "last_seen_at": "2026-12-21T17:35:41+09:00"
   }
  ],
  "approval_queue": [],
@@ -1087,13 +1087,13 @@
    "terms_url": "https://www.kagome.co.jp/info/siteguide.html",
    "enabled": true,
    "fetch_method": "BROWSER_OPEN",
-   "fetch_attempts_total": 3,
-   "fetch_success_total": 3,
+   "fetch_attempts_total": 4,
+   "fetch_success_total": 4,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 0,
-   "last_fetched_at": "2026-12-21T14:35:40+09:00",
-   "last_success_at": "2026-12-21T14:35:40+09:00",
+   "last_fetched_at": "2026-12-21T17:35:41+09:00",
+   "last_success_at": "2026-12-21T17:35:41+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1125,15 +1125,15 @@
    "terms_url": "https://www.suntory.co.jp/group/sbs/terms/",
    "enabled": true,
    "fetch_method": "RSS",
-   "fetch_attempts_total": 3,
+   "fetch_attempts_total": 4,
    "fetch_success_total": 3,
-   "success_rate_total": 100.0,
+   "success_rate_total": 75.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 1,
-   "last_fetched_at": "2026-12-21T14:35:40+09:00",
+   "last_fetched_at": "2026-12-21T17:35:41+09:00",
    "last_success_at": "2026-12-21T14:35:40+09:00",
-   "last_error_at": null,
-   "last_error_summary": null
+   "last_error_at": "2026-12-21T17:35:41+09:00",
+   "last_error_summary": "Remote end closed connection without response"
   },
   {
    "source_id": "SRC-0004",
@@ -1144,15 +1144,15 @@
    "terms_url": "https://channel.panasonic.com/jp/terms-of-use",
    "enabled": true,
    "fetch_method": "RSS",
-   "fetch_attempts_total": 3,
+   "fetch_attempts_total": 4,
    "fetch_success_total": 3,
-   "success_rate_total": 100.0,
+   "success_rate_total": 75.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 1,
-   "last_fetched_at": "2026-12-21T14:35:40+09:00",
+   "last_fetched_at": "2026-12-21T17:35:41+09:00",
    "last_success_at": "2026-12-21T14:35:40+09:00",
-   "last_error_at": null,
-   "last_error_summary": null
+   "last_error_at": "2026-12-21T17:35:41+09:00",
+   "last_error_summary": "HTTP Error 403: Forbidden"
   },
   {
    "source_id": "SRC-0005",
@@ -1163,13 +1163,13 @@
    "terms_url": "https://corporate.jp.sharp/policy-j.html",
    "enabled": true,
    "fetch_method": "RSS",
-   "fetch_attempts_total": 3,
-   "fetch_success_total": 3,
+   "fetch_attempts_total": 4,
+   "fetch_success_total": 4,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 1,
-   "last_fetched_at": "2026-12-21T14:35:40+09:00",
-   "last_success_at": "2026-12-21T14:35:40+09:00",
+   "last_fetched_at": "2026-12-21T17:35:41+09:00",
+   "last_success_at": "2026-12-21T17:35:41+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1182,13 +1182,13 @@
    "terms_url": "https://www.shiseido.co.jp/beautykey/term_of_use/",
    "enabled": true,
    "fetch_method": "BROWSER_OPEN",
-   "fetch_attempts_total": 3,
-   "fetch_success_total": 3,
+   "fetch_attempts_total": 4,
+   "fetch_success_total": 4,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 0,
-   "last_fetched_at": "2026-12-21T14:35:40+09:00",
-   "last_success_at": "2026-12-21T14:35:40+09:00",
+   "last_fetched_at": "2026-12-21T17:35:41+09:00",
+   "last_success_at": "2026-12-21T17:35:41+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1201,13 +1201,13 @@
    "terms_url": "https://www.kao.com/jp/terms-of-use/",
    "enabled": true,
    "fetch_method": "BROWSER_OPEN",
-   "fetch_attempts_total": 3,
-   "fetch_success_total": 3,
+   "fetch_attempts_total": 4,
+   "fetch_success_total": 4,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 0,
-   "last_fetched_at": "2026-12-21T14:35:40+09:00",
-   "last_success_at": "2026-12-21T14:35:40+09:00",
+   "last_fetched_at": "2026-12-21T17:35:41+09:00",
+   "last_success_at": "2026-12-21T17:35:41+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1220,13 +1220,13 @@
    "terms_url": "https://www.sej.co.jp/rule_en.html",
    "enabled": true,
    "fetch_method": "RSS",
-   "fetch_attempts_total": 3,
-   "fetch_success_total": 3,
+   "fetch_attempts_total": 4,
+   "fetch_success_total": 4,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 3,
-   "last_fetched_at": "2026-12-21T14:35:40+09:00",
-   "last_success_at": "2026-12-21T14:35:40+09:00",
+   "last_fetched_at": "2026-12-21T17:35:41+09:00",
+   "last_success_at": "2026-12-21T17:35:41+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1239,13 +1239,13 @@
    "terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "enabled": true,
    "fetch_method": "BROWSER_OPEN",
-   "fetch_attempts_total": 3,
-   "fetch_success_total": 3,
+   "fetch_attempts_total": 4,
+   "fetch_success_total": 4,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 8,
-   "last_fetched_at": "2026-12-21T14:35:40+09:00",
-   "last_success_at": "2026-12-21T14:35:40+09:00",
+   "last_fetched_at": "2026-12-21T17:35:41+09:00",
+   "last_success_at": "2026-12-21T17:35:41+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1315,14 +1315,14 @@
    "terms_url": "https://www.jal.co.jp/jp/ja/footer/policy/",
    "enabled": true,
    "fetch_method": "BROWSER_OPEN",
-   "fetch_attempts_total": 3,
+   "fetch_attempts_total": 4,
    "fetch_success_total": 0,
    "success_rate_total": 0.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 0,
-   "last_fetched_at": "2026-12-21T14:35:40+09:00",
+   "last_fetched_at": "2026-12-21T17:35:41+09:00",
    "last_success_at": null,
-   "last_error_at": "2026-12-21T14:35:40+09:00",
+   "last_error_at": "2026-12-21T17:35:41+09:00",
    "last_error_summary": "HTTP Error 403: Forbidden"
   },
   {
@@ -1334,13 +1334,13 @@
    "terms_url": "https://www.nintendo.com/jp/about_hp.html",
    "enabled": true,
    "fetch_method": "RSS",
-   "fetch_attempts_total": 3,
-   "fetch_success_total": 3,
+   "fetch_attempts_total": 4,
+   "fetch_success_total": 4,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 1,
-   "last_fetched_at": "2026-12-21T14:35:40+09:00",
-   "last_success_at": "2026-12-21T14:35:40+09:00",
+   "last_fetched_at": "2026-12-21T17:35:41+09:00",
+   "last_success_at": "2026-12-21T17:35:41+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1384,12 +1384,12 @@
   }
  ],
  "token_metrics": {
-  "generated_at": "2026-12-21T14:39:28+09:00",
+  "generated_at": "2026-12-21T17:36:00+09:00",
   "date": "2026-12-21",
   "ai_calls": 0,
   "ai_analyzed_count": 0,
-  "rule_based_count": 31,
-  "ai_skipped_count": 13,
+  "rule_based_count": 13,
+  "ai_skipped_count": 29,
   "estimated_tokens": 0,
   "measured_tokens": null,
   "measured_tokens_note": "パイプライン内にAI呼び出しがなく、実測する手段がない",
@@ -1399,11 +1399,11 @@
     "date": "2026-12-21",
     "ai_calls": 0,
     "ai_analyzed_count": 0,
-    "rule_based_count": 75,
-    "ai_skipped_count": 100,
+    "rule_based_count": 112,
+    "ai_skipped_count": 149,
     "estimated_tokens": 0,
     "measured_tokens": null,
-    "runs": 12
+    "runs": 18
    }
   ]
  },
@@ -1422,7 +1422,7 @@
    "icon": "assets/agent-analyst.png",
    "status": "done",
    "status_icon": "assets/agent-done.png",
-   "last_run_at": "2026-12-21T14:39:28+09:00",
+   "last_run_at": "2026-12-21T17:36:00+09:00",
    "processed": 15,
    "has_error": false,
    "summary": "累計15件・今日の新着15件・確認待ち0件"
@@ -1434,10 +1434,10 @@
    "icon": "assets/agent-searcher.png",
    "status": "error",
    "status_icon": "assets/agent-error.png",
-   "last_run_at": "2026-12-21T14:35:40+09:00",
+   "last_run_at": "2026-12-21T17:35:41+09:00",
    "processed": 0,
    "has_error": true,
-   "summary": "新規0件・重複15件・巡回10件・エラー1件"
+   "summary": "新規0件・重複13件・巡回10件・エラー3件"
   },
   {
    "role_id": "thinker",
@@ -1446,10 +1446,10 @@
    "icon": "assets/agent-thinker.png",
    "status": "done",
    "status_icon": "assets/agent-done.png",
-   "last_run_at": "2026-12-21T14:39:28+09:00",
+   "last_run_at": "2026-12-21T17:36:00+09:00",
    "processed": 15,
    "has_error": false,
-   "summary": "判定15件（変更なしスキップ13件）・要確認15件"
+   "summary": "判定15件（変更なしスキップ15件）・要確認15件"
   },
   {
    "role_id": "checker",
@@ -1458,10 +1458,10 @@
    "icon": "assets/agent-checker.png",
    "status": "error",
    "status_icon": "assets/agent-error.png",
-   "last_run_at": "2026-12-21T14:38:54+09:00",
+   "last_run_at": "2026-12-21T17:35:59+09:00",
    "processed": 15,
    "has_error": true,
-   "summary": "処理15件・抽出14件・変更なしスキップ0件・取得エラー1件"
+   "summary": "処理15件・抽出0件・変更なしスキップ14件・取得エラー1件"
   },
   {
    "role_id": "writer",
@@ -1471,9 +1471,9 @@
    "status": "done",
    "status_icon": "assets/agent-done.png",
    "last_run_at": "2026-12-21T14:37:56+09:00",
-   "processed": 4,
+   "processed": 5,
    "has_error": false,
-   "summary": "バックアップ4世代（最新: terms-recheck-20261221）・エラー記録8件"
+   "summary": "バックアップ5世代（最新: terms-recheck-20261221）・エラー記録13件"
   }
  ]
 }
