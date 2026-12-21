@@ -1,0 +1,1657 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-21T13:32:00+09:00",
+ "mode": "prod",
+ "kpi": {
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T12:48:41+09:00",
+  "new_discovered_today": 15,
+  "campaigns_total": 15,
+  "valid_campaigns": 15,
+  "duplicate_excluded_total": 0,
+  "duplicate_by_reason": {
+   "url": 0,
+   "composite": 0
+  },
+  "deadline_buckets": {
+   "URGENT_24H": 0,
+   "WITHIN_3D": 0,
+   "WITHIN_7D": 0,
+   "LATER": 0,
+   "EXPIRED": 0,
+   "UNKNOWN": 15
+  },
+  "deadline_urgent_24h": 0,
+  "deadline_within_3d": 0,
+  "deadline_within_7d": 0,
+  "auto_candidate_count": 0,
+  "manual_required_count": 15,
+  "judgement_state_counts": {
+   "AUTO_ALLOWED": 0,
+   "MANUAL_REQUIRED": 0,
+   "REVIEW_REQUIRED": 15,
+   "PROHIBITED": 0,
+   "INELIGIBLE": 0,
+   "EXPIRED": 0,
+   "DUPLICATE": 0
+  },
+  "kpi_note": "自動応募候補数＝AUTO_ALLOWED件数（Phase 4前は応募実行しない候補数）。手動対応数＝承認キューの未対応件数。"
+ },
+ "campaigns": [
+  {
+   "campaign_id": "SW-0001",
+   "title": "僕も！私も！みんなで ワクワクパーティーしよう！サントリー×『ドラゴンクエストモンスターズ4』コラボキャンペーンを実施！",
+   "organizer": "サントリー",
+   "platform": "web",
+   "prize_name": null,
+   "prize_value_jpy": null,
+   "prize_genre": null,
+   "winners_count": null,
+   "period_start": null,
+   "deadline_at": null,
+   "deadline_date_only": false,
+   "deadline_bucket": "UNKNOWN",
+   "entry_method": "未取得",
+   "eligibility": "未取得",
+   "terms_url": null,
+   "url": "https://www.suntory.co.jp/softdrink/news/pr/article/2026/SBF1751.html?rss=0000000029",
+   "status": "DISCOVERED",
+   "state": "REVIEW_REQUIRED",
+   "score_total": 10,
+   "score_max": 100,
+   "score_breakdown": {
+    "prize_value": {
+     "points": 0,
+     "max": 25,
+     "reason": "賞品金額が未取得のため0点"
+    },
+    "winners_count": {
+     "points": 0,
+     "max": 20,
+     "reason": "当選人数が未取得のため0点"
+    },
+    "entry_effort": {
+     "points": 0,
+     "max": 20,
+     "reason": "応募方法が未取得のため0点"
+    },
+    "condition_simplicity": {
+     "points": 0,
+     "max": 15,
+     "reason": "応募条件が未取得のため0点"
+    },
+    "deadline_leeway": {
+     "points": 0,
+     "max": 10,
+     "reason": "締切が未取得のため0点"
+    },
+    "organizer_trust": {
+     "points": 10,
+     "max": 10,
+     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
+    }
+   },
+   "judgement_reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "confidence": "low",
+   "fraud_flags": [],
+   "quality_class": null,
+   "quality_reasons": null,
+   "source_id": "SRC-0003",
+   "source_name": "サントリー 公式サイト",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.suntory.co.jp/group/sbs/terms/",
+   "created_at": "2026-12-21T12:36:01+09:00",
+   "last_seen_at": "2026-12-21T12:36:01+09:00"
+  },
+  {
+   "campaign_id": "SW-0002",
+   "title": "パナソニック、キリンビバレッジと女性の健康領域における取り組みを開始 ～開発中の飲料と「RizMo」の職域での相互モニターを実施～",
+   "organizer": "パナソニック",
+   "platform": "web",
+   "prize_name": null,
+   "prize_value_jpy": null,
+   "prize_genre": "食品・飲料",
+   "winners_count": null,
+   "period_start": null,
+   "deadline_at": null,
+   "deadline_date_only": false,
+   "deadline_bucket": "UNKNOWN",
+   "entry_method": "未取得",
+   "eligibility": "未取得",
+   "terms_url": null,
+   "url": "https://news.panasonic.com/jp/topics/206999",
+   "status": "DISCOVERED",
+   "state": "REVIEW_REQUIRED",
+   "score_total": 10,
+   "score_max": 100,
+   "score_breakdown": {
+    "prize_value": {
+     "points": 0,
+     "max": 25,
+     "reason": "賞品金額が未取得のため0点"
+    },
+    "winners_count": {
+     "points": 0,
+     "max": 20,
+     "reason": "当選人数が未取得のため0点"
+    },
+    "entry_effort": {
+     "points": 0,
+     "max": 20,
+     "reason": "応募方法が未取得のため0点"
+    },
+    "condition_simplicity": {
+     "points": 0,
+     "max": 15,
+     "reason": "応募条件が未取得のため0点"
+    },
+    "deadline_leeway": {
+     "points": 0,
+     "max": 10,
+     "reason": "締切が未取得のため0点"
+    },
+    "organizer_trust": {
+     "points": 10,
+     "max": 10,
+     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
+    }
+   },
+   "judgement_reasons": [
+    "応募URLが情報源サイトの別ホストへ誘導している"
+   ],
+   "confidence": "low",
+   "fraud_flags": [
+    {
+     "flag": "external_subdomain",
+     "severity": "weak",
+     "detail": "応募URLが情報源サイトの別ホストへ誘導している"
+    }
+   ],
+   "quality_class": "NOT_A_CAMPAIGN",
+   "quality_reasons": [
+    "懸賞シグナル（キャンペーン/プレゼント/懸賞等の語）が実質ない"
+   ],
+   "source_id": "SRC-0004",
+   "source_name": "パナソニック 公式サイト",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://channel.panasonic.com/jp/terms-of-use",
+   "created_at": "2026-12-21T12:36:01+09:00",
+   "last_seen_at": "2026-12-21T12:36:01+09:00"
+  },
+  {
+   "campaign_id": "SW-0003",
+   "title": "東京都が実施する「TOKYO眠り方改革キャンペーン」に協賛",
+   "organizer": "シャープ",
+   "platform": "web",
+   "prize_name": null,
+   "prize_value_jpy": null,
+   "prize_genre": "未取得",
+   "winners_count": null,
+   "period_start": null,
+   "deadline_at": null,
+   "deadline_date_only": false,
+   "deadline_bucket": "UNKNOWN",
+   "entry_method": "未取得",
+   "eligibility": "未取得",
+   "terms_url": null,
+   "url": "http://corporate.jp.sharp/news/261126-b.html",
+   "status": "DISCOVERED",
+   "state": "REVIEW_REQUIRED",
+   "score_total": 10,
+   "score_max": 100,
+   "score_breakdown": {
+    "prize_value": {
+     "points": 0,
+     "max": 25,
+     "reason": "賞品金額が未取得のため0点"
+    },
+    "winners_count": {
+     "points": 0,
+     "max": 20,
+     "reason": "当選人数が未取得のため0点"
+    },
+    "entry_effort": {
+     "points": 0,
+     "max": 20,
+     "reason": "応募方法が未取得のため0点"
+    },
+    "condition_simplicity": {
+     "points": 0,
+     "max": 15,
+     "reason": "応募条件が未取得のため0点"
+    },
+    "deadline_leeway": {
+     "points": 0,
+     "max": 10,
+     "reason": "締切が未取得のため0点"
+    },
+    "organizer_trust": {
+     "points": 10,
+     "max": 10,
+     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
+    }
+   },
+   "judgement_reasons": [
+    "応募URLが情報源サイトの別ホストへ誘導している"
+   ],
+   "confidence": "low",
+   "fraud_flags": [
+    {
+     "flag": "external_subdomain",
+     "severity": "weak",
+     "detail": "応募URLが情報源サイトの別ホストへ誘導している"
+    }
+   ],
+   "quality_class": "NEWS_ONLY",
+   "quality_reasons": [
+    "協賛・開催告知・リリース型のページで応募導線が確認できない"
+   ],
+   "source_id": "SRC-0005",
+   "source_name": "シャープ 公式サイト",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://corporate.jp.sharp/policy-j.html",
+   "created_at": "2026-12-21T12:36:01+09:00",
+   "last_seen_at": "2026-12-21T12:36:01+09:00"
+  },
+  {
+   "campaign_id": "SW-0004",
+   "title": "大人気「ちいかわ」コラボや、豪華海鮮恵方巻も登場！セブン-イレブンの恵方巻が12月21日（月）から予約開始 〜7NOW限定50円引きキャンペーンも実施〜",
+   "organizer": "セブン-イレブン",
+   "platform": "web",
+   "prize_name": null,
+   "prize_value_jpy": null,
+   "prize_genre": "食品・飲料",
+   "winners_count": null,
+   "period_start": null,
+   "deadline_at": null,
+   "deadline_date_only": false,
+   "deadline_bucket": "UNKNOWN",
+   "entry_method": "未取得",
+   "eligibility": "未取得",
+   "terms_url": null,
+   "url": "https://www.sej.co.jp/company/news_release/news/2026/202612151100.html",
+   "status": "DISCOVERED",
+   "state": "REVIEW_REQUIRED",
+   "score_total": 10,
+   "score_max": 100,
+   "score_breakdown": {
+    "prize_value": {
+     "points": 0,
+     "max": 25,
+     "reason": "賞品金額が未取得のため0点"
+    },
+    "winners_count": {
+     "points": 0,
+     "max": 20,
+     "reason": "当選人数が未取得のため0点"
+    },
+    "entry_effort": {
+     "points": 0,
+     "max": 20,
+     "reason": "応募方法が未取得のため0点"
+    },
+    "condition_simplicity": {
+     "points": 0,
+     "max": 15,
+     "reason": "応募条件が未取得のため0点"
+    },
+    "deadline_leeway": {
+     "points": 0,
+     "max": 10,
+     "reason": "締切が未取得のため0点"
+    },
+    "organizer_trust": {
+     "points": 10,
+     "max": 10,
+     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
+    }
+   },
+   "judgement_reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "confidence": "low",
+   "fraud_flags": [],
+   "quality_class": "NEWS_ONLY",
+   "quality_reasons": [
+    "協賛・開催告知・リリース型のページで応募導線が確認できない"
+   ],
+   "source_id": "SRC-0008",
+   "source_name": "セブン-イレブン 公式サイト",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.sej.co.jp/rule_en.html",
+   "created_at": "2026-12-21T12:36:01+09:00",
+   "last_seen_at": "2026-12-21T12:36:01+09:00"
+  },
+  {
+   "campaign_id": "SW-0005",
+   "title": "『欲望のままに 背徳メシフェア』第2弾は“チーズ”が主役！ チーズを使ったおむすびやパスタなどを12月15日（火）より順次発売 〜第1弾商品も好評販売中！セット購入でお得なキャンペーンも～",
+   "organizer": "セブン-イレブン",
+   "platform": "web",
+   "prize_name": null,
+   "prize_value_jpy": null,
+   "prize_genre": "食品・飲料",
+   "winners_count": null,
+   "period_start": "2026-12-17",
+   "deadline_at": null,
+   "deadline_date_only": false,
+   "deadline_bucket": "UNKNOWN",
+   "entry_method": "購入・レシート",
+   "eligibility": "未取得",
+   "terms_url": null,
+   "url": "https://www.sej.co.jp/company/news_release/news/2026/202612081000.html",
+   "status": "DISCOVERED",
+   "state": "REVIEW_REQUIRED",
+   "score_total": 15,
+   "score_max": 100,
+   "score_breakdown": {
+    "prize_value": {
+     "points": 0,
+     "max": 25,
+     "reason": "賞品金額が未取得のため0点"
+    },
+    "winners_count": {
+     "points": 0,
+     "max": 20,
+     "reason": "当選人数が未取得のため0点"
+    },
+    "entry_effort": {
+     "points": 5,
+     "max": 20,
+     "reason": "購入・来店・郵送など手間が大きい応募方法"
+    },
+    "condition_simplicity": {
+     "points": 0,
+     "max": 15,
+     "reason": "応募条件が未取得のため0点"
+    },
+    "deadline_leeway": {
+     "points": 0,
+     "max": 10,
+     "reason": "締切が未取得のため0点"
+    },
+    "organizer_trust": {
+     "points": 10,
+     "max": 10,
+     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
+    }
+   },
+   "judgement_reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "confidence": "low",
+   "fraud_flags": [],
+   "quality_class": "CAMPAIGN_CONFIRMED",
+   "quality_reasons": [
+    "応募導線を確認: 応募方法・応募期間"
+   ],
+   "source_id": "SRC-0008",
+   "source_name": "セブン-イレブン 公式サイト",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.sej.co.jp/rule_en.html",
+   "created_at": "2026-12-21T12:36:01+09:00",
+   "last_seen_at": "2026-12-21T12:36:01+09:00"
+  },
+  {
+   "campaign_id": "SW-0006",
+   "title": "『欲望のままに 背徳メシフェア』を12月8日（火）より開催 にんにくやチーズ使用でガッツリ満足感のある全16品が登場！ 〜対象のカップ焼きそばとおにぎり・寿司の同時購入で150円引きのキャンペーンも実施～",
+   "organizer": "セブン-イレブン",
+   "platform": "web",
+   "prize_name": null,
+   "prize_value_jpy": null,
+   "prize_genre": "食品・飲料",
+   "winners_count": null,
+   "period_start": "2026-12-17",
+   "deadline_at": null,
+   "deadline_date_only": false,
+   "deadline_bucket": "UNKNOWN",
+   "entry_method": "購入・レシート",
+   "eligibility": "未取得",
+   "terms_url": null,
+   "url": "https://www.sej.co.jp/company/news_release/news/2026/202612011000.html",
+   "status": "DISCOVERED",
+   "state": "REVIEW_REQUIRED",
+   "score_total": 15,
+   "score_max": 100,
+   "score_breakdown": {
+    "prize_value": {
+     "points": 0,
+     "max": 25,
+     "reason": "賞品金額が未取得のため0点"
+    },
+    "winners_count": {
+     "points": 0,
+     "max": 20,
+     "reason": "当選人数が未取得のため0点"
+    },
+    "entry_effort": {
+     "points": 5,
+     "max": 20,
+     "reason": "購入・来店・郵送など手間が大きい応募方法"
+    },
+    "condition_simplicity": {
+     "points": 0,
+     "max": 15,
+     "reason": "応募条件が未取得のため0点"
+    },
+    "deadline_leeway": {
+     "points": 0,
+     "max": 10,
+     "reason": "締切が未取得のため0点"
+    },
+    "organizer_trust": {
+     "points": 10,
+     "max": 10,
+     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
+    }
+   },
+   "judgement_reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "confidence": "low",
+   "fraud_flags": [],
+   "quality_class": "CAMPAIGN_CONFIRMED",
+   "quality_reasons": [
+    "応募導線を確認: 応募方法・応募期間"
+   ],
+   "source_id": "SRC-0008",
+   "source_name": "セブン-イレブン 公式サイト",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.sej.co.jp/rule_en.html",
+   "created_at": "2026-12-21T12:36:01+09:00",
+   "last_seen_at": "2026-12-21T12:36:01+09:00"
+  },
+  {
+   "campaign_id": "SW-0007",
+   "title": "エンタメ・キャンペーン一覧",
+   "organizer": "ローソン",
+   "platform": "web",
+   "prize_name": null,
+   "prize_value_jpy": null,
+   "prize_genre": "未取得",
+   "winners_count": null,
+   "period_start": null,
+   "deadline_at": null,
+   "deadline_date_only": false,
+   "deadline_bucket": "UNKNOWN",
+   "entry_method": "未取得",
+   "eligibility": "未取得",
+   "terms_url": null,
+   "url": "https://www.lawson.co.jp/campaign/index.html",
+   "status": "DISCOVERED",
+   "state": "REVIEW_REQUIRED",
+   "score_total": 10,
+   "score_max": 100,
+   "score_breakdown": {
+    "prize_value": {
+     "points": 0,
+     "max": 25,
+     "reason": "賞品金額が未取得のため0点"
+    },
+    "winners_count": {
+     "points": 0,
+     "max": 20,
+     "reason": "当選人数が未取得のため0点"
+    },
+    "entry_effort": {
+     "points": 0,
+     "max": 20,
+     "reason": "応募方法が未取得のため0点"
+    },
+    "condition_simplicity": {
+     "points": 0,
+     "max": 15,
+     "reason": "応募条件が未取得のため0点"
+    },
+    "deadline_leeway": {
+     "points": 0,
+     "max": 10,
+     "reason": "締切が未取得のため0点"
+    },
+    "organizer_trust": {
+     "points": 10,
+     "max": 10,
+     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
+    }
+   },
+   "judgement_reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "confidence": "low",
+   "fraud_flags": [],
+   "quality_class": "CAMPAIGN_LIKELY",
+   "quality_reasons": [
+    "懸賞らしいキーワードはあるが応募方法・期間・導線が未確認"
+   ],
+   "source_id": "SRC-0009",
+   "source_name": "ローソン 公式サイト",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "created_at": "2026-12-21T12:36:01+09:00",
+   "last_seen_at": "2026-12-21T12:36:01+09:00"
+  },
+  {
+   "campaign_id": "SW-0008",
+   "title": "Mrs. GREEN APPLE キャンペーン",
+   "organizer": "ローソン",
+   "platform": "web",
+   "prize_name": null,
+   "prize_value_jpy": null,
+   "prize_genre": "未取得",
+   "winners_count": null,
+   "period_start": null,
+   "deadline_at": null,
+   "deadline_date_only": false,
+   "deadline_bucket": "UNKNOWN",
+   "entry_method": "未取得",
+   "eligibility": "未取得",
+   "terms_url": null,
+   "url": "https://www.lawson.co.jp/lab/campaign/mrsgreenapple/",
+   "status": "DISCOVERED",
+   "state": "REVIEW_REQUIRED",
+   "score_total": 10,
+   "score_max": 100,
+   "score_breakdown": {
+    "prize_value": {
+     "points": 0,
+     "max": 25,
+     "reason": "賞品金額が未取得のため0点"
+    },
+    "winners_count": {
+     "points": 0,
+     "max": 20,
+     "reason": "当選人数が未取得のため0点"
+    },
+    "entry_effort": {
+     "points": 0,
+     "max": 20,
+     "reason": "応募方法が未取得のため0点"
+    },
+    "condition_simplicity": {
+     "points": 0,
+     "max": 15,
+     "reason": "応募条件が未取得のため0点"
+    },
+    "deadline_leeway": {
+     "points": 0,
+     "max": 10,
+     "reason": "締切が未取得のため0点"
+    },
+    "organizer_trust": {
+     "points": 10,
+     "max": 10,
+     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
+    }
+   },
+   "judgement_reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "confidence": "low",
+   "fraud_flags": [],
+   "quality_class": "CAMPAIGN_LIKELY",
+   "quality_reasons": [
+    "懸賞らしいキーワードはあるが応募方法・期間・導線が未確認"
+   ],
+   "source_id": "SRC-0009",
+   "source_name": "ローソン 公式サイト",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "created_at": "2026-12-21T12:36:01+09:00",
+   "last_seen_at": "2026-12-21T12:36:01+09:00"
+  },
+  {
+   "campaign_id": "SW-0009",
+   "title": "Fate/Grand Order キャンペーン",
+   "organizer": "ローソン",
+   "platform": "web",
+   "prize_name": null,
+   "prize_value_jpy": null,
+   "prize_genre": "未取得",
+   "winners_count": null,
+   "period_start": null,
+   "deadline_at": null,
+   "deadline_date_only": false,
+   "deadline_bucket": "UNKNOWN",
+   "entry_method": "未取得",
+   "eligibility": "未取得",
+   "terms_url": null,
+   "url": "https://www.lawson.co.jp/lab/campaign/fate_go/",
+   "status": "DISCOVERED",
+   "state": "REVIEW_REQUIRED",
+   "score_total": 10,
+   "score_max": 100,
+   "score_breakdown": {
+    "prize_value": {
+     "points": 0,
+     "max": 25,
+     "reason": "賞品金額が未取得のため0点"
+    },
+    "winners_count": {
+     "points": 0,
+     "max": 20,
+     "reason": "当選人数が未取得のため0点"
+    },
+    "entry_effort": {
+     "points": 0,
+     "max": 20,
+     "reason": "応募方法が未取得のため0点"
+    },
+    "condition_simplicity": {
+     "points": 0,
+     "max": 15,
+     "reason": "応募条件が未取得のため0点"
+    },
+    "deadline_leeway": {
+     "points": 0,
+     "max": 10,
+     "reason": "締切が未取得のため0点"
+    },
+    "organizer_trust": {
+     "points": 10,
+     "max": 10,
+     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
+    }
+   },
+   "judgement_reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "confidence": "low",
+   "fraud_flags": [],
+   "quality_class": "CAMPAIGN_LIKELY",
+   "quality_reasons": [
+    "懸賞らしいキーワードはあるが応募方法・期間・導線が未確認"
+   ],
+   "source_id": "SRC-0009",
+   "source_name": "ローソン 公式サイト",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "created_at": "2026-12-21T12:36:01+09:00",
+   "last_seen_at": "2026-12-21T12:36:01+09:00"
+  },
+  {
+   "campaign_id": "SW-0010",
+   "title": "『崩壊：スターレイル』キャンペーン",
+   "organizer": "ローソン",
+   "platform": "web",
+   "prize_name": null,
+   "prize_value_jpy": null,
+   "prize_genre": "未取得",
+   "winners_count": null,
+   "period_start": null,
+   "deadline_at": null,
+   "deadline_date_only": false,
+   "deadline_bucket": "UNKNOWN",
+   "entry_method": "未取得",
+   "eligibility": "未取得",
+   "terms_url": null,
+   "url": "https://www.lawson.co.jp/lab/campaign/thf2026/",
+   "status": "DISCOVERED",
+   "state": "REVIEW_REQUIRED",
+   "score_total": 10,
+   "score_max": 100,
+   "score_breakdown": {
+    "prize_value": {
+     "points": 0,
+     "max": 25,
+     "reason": "賞品金額が未取得のため0点"
+    },
+    "winners_count": {
+     "points": 0,
+     "max": 20,
+     "reason": "当選人数が未取得のため0点"
+    },
+    "entry_effort": {
+     "points": 0,
+     "max": 20,
+     "reason": "応募方法が未取得のため0点"
+    },
+    "condition_simplicity": {
+     "points": 0,
+     "max": 15,
+     "reason": "応募条件が未取得のため0点"
+    },
+    "deadline_leeway": {
+     "points": 0,
+     "max": 10,
+     "reason": "締切が未取得のため0点"
+    },
+    "organizer_trust": {
+     "points": 10,
+     "max": 10,
+     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
+    }
+   },
+   "judgement_reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "confidence": "low",
+   "fraud_flags": [],
+   "quality_class": "CAMPAIGN_LIKELY",
+   "quality_reasons": [
+    "懸賞らしいキーワードはあるが応募方法・期間・導線が未確認"
+   ],
+   "source_id": "SRC-0009",
+   "source_name": "ローソン 公式サイト",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "created_at": "2026-12-21T12:36:01+09:00",
+   "last_seen_at": "2026-12-21T12:36:01+09:00"
+  },
+  {
+   "campaign_id": "SW-0011",
+   "title": "「学園アイドルマスター」キャンペーン",
+   "organizer": "ローソン",
+   "platform": "web",
+   "prize_name": null,
+   "prize_value_jpy": null,
+   "prize_genre": "未取得",
+   "winners_count": null,
+   "period_start": null,
+   "deadline_at": null,
+   "deadline_date_only": false,
+   "deadline_bucket": "UNKNOWN",
+   "entry_method": "未取得",
+   "eligibility": "未取得",
+   "terms_url": null,
+   "url": "https://www.lawson.co.jp/lab/campaign/gkmas/",
+   "status": "DISCOVERED",
+   "state": "REVIEW_REQUIRED",
+   "score_total": 10,
+   "score_max": 100,
+   "score_breakdown": {
+    "prize_value": {
+     "points": 0,
+     "max": 25,
+     "reason": "賞品金額が未取得のため0点"
+    },
+    "winners_count": {
+     "points": 0,
+     "max": 20,
+     "reason": "当選人数が未取得のため0点"
+    },
+    "entry_effort": {
+     "points": 0,
+     "max": 20,
+     "reason": "応募方法が未取得のため0点"
+    },
+    "condition_simplicity": {
+     "points": 0,
+     "max": 15,
+     "reason": "応募条件が未取得のため0点"
+    },
+    "deadline_leeway": {
+     "points": 0,
+     "max": 10,
+     "reason": "締切が未取得のため0点"
+    },
+    "organizer_trust": {
+     "points": 10,
+     "max": 10,
+     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
+    }
+   },
+   "judgement_reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "confidence": "low",
+   "fraud_flags": [],
+   "quality_class": "CAMPAIGN_LIKELY",
+   "quality_reasons": [
+    "懸賞らしいキーワードはあるが応募方法・期間・導線が未確認"
+   ],
+   "source_id": "SRC-0009",
+   "source_name": "ローソン 公式サイト",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "created_at": "2026-12-21T12:36:01+09:00",
+   "last_seen_at": "2026-12-21T12:36:01+09:00"
+  },
+  {
+   "campaign_id": "SW-0012",
+   "title": "[予告]『鳴潮』キャンペーン",
+   "organizer": "ローソン",
+   "platform": "web",
+   "prize_name": null,
+   "prize_value_jpy": null,
+   "prize_genre": "未取得",
+   "winners_count": null,
+   "period_start": null,
+   "deadline_at": null,
+   "deadline_date_only": false,
+   "deadline_bucket": "UNKNOWN",
+   "entry_method": "未取得",
+   "eligibility": "未取得",
+   "terms_url": null,
+   "url": "https://www.lawson.co.jp/lab/campaign/wutheringwaves/",
+   "status": "DISCOVERED",
+   "state": "REVIEW_REQUIRED",
+   "score_total": 10,
+   "score_max": 100,
+   "score_breakdown": {
+    "prize_value": {
+     "points": 0,
+     "max": 25,
+     "reason": "賞品金額が未取得のため0点"
+    },
+    "winners_count": {
+     "points": 0,
+     "max": 20,
+     "reason": "当選人数が未取得のため0点"
+    },
+    "entry_effort": {
+     "points": 0,
+     "max": 20,
+     "reason": "応募方法が未取得のため0点"
+    },
+    "condition_simplicity": {
+     "points": 0,
+     "max": 15,
+     "reason": "応募条件が未取得のため0点"
+    },
+    "deadline_leeway": {
+     "points": 0,
+     "max": 10,
+     "reason": "締切が未取得のため0点"
+    },
+    "organizer_trust": {
+     "points": 10,
+     "max": 10,
+     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
+    }
+   },
+   "judgement_reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "confidence": "low",
+   "fraud_flags": [],
+   "quality_class": "CAMPAIGN_LIKELY",
+   "quality_reasons": [
+    "懸賞らしいキーワードはあるが応募方法・期間・導線が未確認"
+   ],
+   "source_id": "SRC-0009",
+   "source_name": "ローソン 公式サイト",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "created_at": "2026-12-21T12:36:01+09:00",
+   "last_seen_at": "2026-12-21T12:36:01+09:00"
+  },
+  {
+   "campaign_id": "SW-0013",
+   "title": "[予告]超特急キャンペーン",
+   "organizer": "ローソン",
+   "platform": "web",
+   "prize_name": null,
+   "prize_value_jpy": null,
+   "prize_genre": "未取得",
+   "winners_count": null,
+   "period_start": null,
+   "deadline_at": null,
+   "deadline_date_only": false,
+   "deadline_bucket": "UNKNOWN",
+   "entry_method": "未取得",
+   "eligibility": "未取得",
+   "terms_url": null,
+   "url": "https://www.lawson.co.jp/lab/campaign/bullettrain/",
+   "status": "DISCOVERED",
+   "state": "REVIEW_REQUIRED",
+   "score_total": 10,
+   "score_max": 100,
+   "score_breakdown": {
+    "prize_value": {
+     "points": 0,
+     "max": 25,
+     "reason": "賞品金額が未取得のため0点"
+    },
+    "winners_count": {
+     "points": 0,
+     "max": 20,
+     "reason": "当選人数が未取得のため0点"
+    },
+    "entry_effort": {
+     "points": 0,
+     "max": 20,
+     "reason": "応募方法が未取得のため0点"
+    },
+    "condition_simplicity": {
+     "points": 0,
+     "max": 15,
+     "reason": "応募条件が未取得のため0点"
+    },
+    "deadline_leeway": {
+     "points": 0,
+     "max": 10,
+     "reason": "締切が未取得のため0点"
+    },
+    "organizer_trust": {
+     "points": 10,
+     "max": 10,
+     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
+    }
+   },
+   "judgement_reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "confidence": "low",
+   "fraud_flags": [],
+   "quality_class": "CAMPAIGN_LIKELY",
+   "quality_reasons": [
+    "懸賞らしいキーワードはあるが応募方法・期間・導線が未確認"
+   ],
+   "source_id": "SRC-0009",
+   "source_name": "ローソン 公式サイト",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "created_at": "2026-12-21T12:36:01+09:00",
+   "last_seen_at": "2026-12-21T12:36:01+09:00"
+  },
+  {
+   "campaign_id": "SW-0014",
+   "title": "エンタメ・キャンペーン",
+   "organizer": "ローソン",
+   "platform": "web",
+   "prize_name": null,
+   "prize_value_jpy": null,
+   "prize_genre": "未取得",
+   "winners_count": null,
+   "period_start": null,
+   "deadline_at": null,
+   "deadline_date_only": false,
+   "deadline_bucket": "UNKNOWN",
+   "entry_method": "未取得",
+   "eligibility": "未取得",
+   "terms_url": null,
+   "url": "https://www.lawson.co.jp/campaign/",
+   "status": "DISCOVERED",
+   "state": "REVIEW_REQUIRED",
+   "score_total": 10,
+   "score_max": 100,
+   "score_breakdown": {
+    "prize_value": {
+     "points": 0,
+     "max": 25,
+     "reason": "賞品金額が未取得のため0点"
+    },
+    "winners_count": {
+     "points": 0,
+     "max": 20,
+     "reason": "当選人数が未取得のため0点"
+    },
+    "entry_effort": {
+     "points": 0,
+     "max": 20,
+     "reason": "応募方法が未取得のため0点"
+    },
+    "condition_simplicity": {
+     "points": 0,
+     "max": 15,
+     "reason": "応募条件が未取得のため0点"
+    },
+    "deadline_leeway": {
+     "points": 0,
+     "max": 10,
+     "reason": "締切が未取得のため0点"
+    },
+    "organizer_trust": {
+     "points": 10,
+     "max": 10,
+     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
+    }
+   },
+   "judgement_reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "confidence": "low",
+   "fraud_flags": [],
+   "quality_class": "CAMPAIGN_LIKELY",
+   "quality_reasons": [
+    "懸賞らしいキーワードはあるが応募方法・期間・導線が未確認"
+   ],
+   "source_id": "SRC-0009",
+   "source_name": "ローソン 公式サイト",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "created_at": "2026-12-21T12:36:01+09:00",
+   "last_seen_at": "2026-12-21T12:36:01+09:00"
+  },
+  {
+   "campaign_id": "SW-0015",
+   "title": "『Pokémon LEGENDS Z-A』で、色違いのゼルネアスとイベルタルをプレゼント。ランクバトル「Z-A Battle Club」や『Nintendo Music』などの最新情報もご紹介。",
+   "organizer": "任天堂",
+   "platform": "web",
+   "prize_name": null,
+   "prize_value_jpy": null,
+   "prize_genre": "未取得",
+   "winners_count": null,
+   "period_start": null,
+   "deadline_at": null,
+   "deadline_date_only": false,
+   "deadline_bucket": "UNKNOWN",
+   "entry_method": "未取得",
+   "eligibility": "未取得",
+   "terms_url": null,
+   "url": "https://www.nintendo.com/jp/topics/article/ca66cb98-a7da-4203-8813-3b0c3e3eb5c9",
+   "status": "DISCOVERED",
+   "state": "REVIEW_REQUIRED",
+   "score_total": 10,
+   "score_max": 100,
+   "score_breakdown": {
+    "prize_value": {
+     "points": 0,
+     "max": 25,
+     "reason": "賞品金額が未取得のため0点"
+    },
+    "winners_count": {
+     "points": 0,
+     "max": 20,
+     "reason": "当選人数が未取得のため0点"
+    },
+    "entry_effort": {
+     "points": 0,
+     "max": 20,
+     "reason": "応募方法が未取得のため0点"
+    },
+    "condition_simplicity": {
+     "points": 0,
+     "max": 15,
+     "reason": "応募条件が未取得のため0点"
+    },
+    "deadline_leeway": {
+     "points": 0,
+     "max": 10,
+     "reason": "締切が未取得のため0点"
+    },
+    "organizer_trust": {
+     "points": 10,
+     "max": 10,
+     "reason": "公式情報源として規約確認済み（terms_status=READ_ONLY）"
+    }
+   },
+   "judgement_reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "confidence": "low",
+   "fraud_flags": [],
+   "quality_class": "NEWS_ONLY",
+   "quality_reasons": [
+    "協賛・開催告知・リリース型のページで応募導線が確認できない"
+   ],
+   "source_id": "SRC-0014",
+   "source_name": "任天堂 公式サイト",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.nintendo.com/jp/about_hp.html",
+   "created_at": "2026-12-21T12:36:01+09:00",
+   "last_seen_at": "2026-12-21T12:36:01+09:00"
+  }
+ ],
+ "approval_queue": [
+  {
+   "campaign_id": "SW-0001",
+   "status": "PENDING",
+   "state": "REVIEW_REQUIRED",
+   "title": "僕も！私も！みんなで ワクワクパーティーしよう！サントリー×『ドラゴンクエストモンスターズ4』コラボキャンペーンを実施！",
+   "url": "https://www.suntory.co.jp/softdrink/news/pr/article/2026/SBF1751.html?rss=0000000029",
+   "reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "required_action": "規約・条件を確認し、応募可否を判断する",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.suntory.co.jp/group/sbs/terms/",
+   "score_total": 10,
+   "queued_at": "2026-12-21T12:36:15+09:00"
+  },
+  {
+   "campaign_id": "SW-0002",
+   "status": "PENDING",
+   "state": "REVIEW_REQUIRED",
+   "title": "パナソニック、キリンビバレッジと女性の健康領域における取り組みを開始 ～開発中の飲料と「RizMo」の職域での相互モニターを実施～",
+   "url": "https://news.panasonic.com/jp/topics/206999",
+   "reasons": [
+    "応募URLが情報源サイトの別ホストへ誘導している"
+   ],
+   "required_action": "規約・条件を確認し、応募可否を判断する",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://channel.panasonic.com/jp/terms-of-use",
+   "score_total": 10,
+   "queued_at": "2026-12-21T12:36:15+09:00"
+  },
+  {
+   "campaign_id": "SW-0003",
+   "status": "PENDING",
+   "state": "REVIEW_REQUIRED",
+   "title": "東京都が実施する「TOKYO眠り方改革キャンペーン」に協賛",
+   "url": "http://corporate.jp.sharp/news/261126-b.html",
+   "reasons": [
+    "応募URLが情報源サイトの別ホストへ誘導している"
+   ],
+   "required_action": "規約・条件を確認し、応募可否を判断する",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://corporate.jp.sharp/policy-j.html",
+   "score_total": 10,
+   "queued_at": "2026-12-21T12:36:15+09:00"
+  },
+  {
+   "campaign_id": "SW-0004",
+   "status": "PENDING",
+   "state": "REVIEW_REQUIRED",
+   "title": "大人気「ちいかわ」コラボや、豪華海鮮恵方巻も登場！セブン-イレブンの恵方巻が12月21日（月）から予約開始 〜7NOW限定50円引きキャンペーンも実施〜",
+   "url": "https://www.sej.co.jp/company/news_release/news/2026/202612151100.html",
+   "reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "required_action": "規約・条件を確認し、応募可否を判断する",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.sej.co.jp/rule_en.html",
+   "score_total": 10,
+   "queued_at": "2026-12-21T12:36:15+09:00"
+  },
+  {
+   "campaign_id": "SW-0005",
+   "status": "PENDING",
+   "state": "REVIEW_REQUIRED",
+   "title": "『欲望のままに 背徳メシフェア』第2弾は“チーズ”が主役！ チーズを使ったおむすびやパスタなどを12月15日（火）より順次発売 〜第1弾商品も好評販売中！セット購入でお得なキャンペーンも～",
+   "url": "https://www.sej.co.jp/company/news_release/news/2026/202612081000.html",
+   "reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "required_action": "規約・条件を確認し、応募可否を判断する",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.sej.co.jp/rule_en.html",
+   "score_total": 10,
+   "queued_at": "2026-12-21T12:36:15+09:00"
+  },
+  {
+   "campaign_id": "SW-0006",
+   "status": "PENDING",
+   "state": "REVIEW_REQUIRED",
+   "title": "『欲望のままに 背徳メシフェア』を12月8日（火）より開催 にんにくやチーズ使用でガッツリ満足感のある全16品が登場！ 〜対象のカップ焼きそばとおにぎり・寿司の同時購入で150円引きのキャンペーンも実施～",
+   "url": "https://www.sej.co.jp/company/news_release/news/2026/202612011000.html",
+   "reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "required_action": "規約・条件を確認し、応募可否を判断する",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.sej.co.jp/rule_en.html",
+   "score_total": 10,
+   "queued_at": "2026-12-21T12:36:15+09:00"
+  },
+  {
+   "campaign_id": "SW-0007",
+   "status": "PENDING",
+   "state": "REVIEW_REQUIRED",
+   "title": "エンタメ・キャンペーン一覧",
+   "url": "https://www.lawson.co.jp/campaign/index.html",
+   "reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "required_action": "規約・条件を確認し、応募可否を判断する",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "score_total": 10,
+   "queued_at": "2026-12-21T12:36:15+09:00"
+  },
+  {
+   "campaign_id": "SW-0008",
+   "status": "PENDING",
+   "state": "REVIEW_REQUIRED",
+   "title": "Mrs. GREEN APPLE キャンペーン",
+   "url": "https://www.lawson.co.jp/lab/campaign/mrsgreenapple/",
+   "reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "required_action": "規約・条件を確認し、応募可否を判断する",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "score_total": 10,
+   "queued_at": "2026-12-21T12:36:15+09:00"
+  },
+  {
+   "campaign_id": "SW-0009",
+   "status": "PENDING",
+   "state": "REVIEW_REQUIRED",
+   "title": "Fate/Grand Order キャンペーン",
+   "url": "https://www.lawson.co.jp/lab/campaign/fate_go/",
+   "reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "required_action": "規約・条件を確認し、応募可否を判断する",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "score_total": 10,
+   "queued_at": "2026-12-21T12:36:15+09:00"
+  },
+  {
+   "campaign_id": "SW-0010",
+   "status": "PENDING",
+   "state": "REVIEW_REQUIRED",
+   "title": "『崩壊：スターレイル』キャンペーン",
+   "url": "https://www.lawson.co.jp/lab/campaign/thf2026/",
+   "reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "required_action": "規約・条件を確認し、応募可否を判断する",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "score_total": 10,
+   "queued_at": "2026-12-21T12:36:15+09:00"
+  },
+  {
+   "campaign_id": "SW-0011",
+   "status": "PENDING",
+   "state": "REVIEW_REQUIRED",
+   "title": "「学園アイドルマスター」キャンペーン",
+   "url": "https://www.lawson.co.jp/lab/campaign/gkmas/",
+   "reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "required_action": "規約・条件を確認し、応募可否を判断する",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "score_total": 10,
+   "queued_at": "2026-12-21T12:36:15+09:00"
+  },
+  {
+   "campaign_id": "SW-0012",
+   "status": "PENDING",
+   "state": "REVIEW_REQUIRED",
+   "title": "[予告]『鳴潮』キャンペーン",
+   "url": "https://www.lawson.co.jp/lab/campaign/wutheringwaves/",
+   "reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "required_action": "規約・条件を確認し、応募可否を判断する",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "score_total": 10,
+   "queued_at": "2026-12-21T12:36:15+09:00"
+  },
+  {
+   "campaign_id": "SW-0013",
+   "status": "PENDING",
+   "state": "REVIEW_REQUIRED",
+   "title": "[予告]超特急キャンペーン",
+   "url": "https://www.lawson.co.jp/lab/campaign/bullettrain/",
+   "reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "required_action": "規約・条件を確認し、応募可否を判断する",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "score_total": 10,
+   "queued_at": "2026-12-21T12:36:15+09:00"
+  },
+  {
+   "campaign_id": "SW-0014",
+   "status": "PENDING",
+   "state": "REVIEW_REQUIRED",
+   "title": "エンタメ・キャンペーン",
+   "url": "https://www.lawson.co.jp/campaign/",
+   "reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "required_action": "規約・条件を確認し、応募可否を判断する",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "score_total": 10,
+   "queued_at": "2026-12-21T12:36:15+09:00"
+  },
+  {
+   "campaign_id": "SW-0015",
+   "status": "PENDING",
+   "state": "REVIEW_REQUIRED",
+   "title": "『Pokémon LEGENDS Z-A』で、色違いのゼルネアスとイベルタルをプレゼント。ランクバトル「Z-A Battle Club」や『Nintendo Music』などの最新情報もご紹介。",
+   "url": "https://www.nintendo.com/jp/topics/article/ca66cb98-a7da-4203-8813-3b0c3e3eb5c9",
+   "reasons": [
+    "キャンペーン個別規約が未取得で、自動応募の明示許可を確認できない"
+   ],
+   "required_action": "規約・条件を確認し、応募可否を判断する",
+   "source_terms_status": "READ_ONLY",
+   "source_terms_url": "https://www.nintendo.com/jp/about_hp.html",
+   "score_total": 10,
+   "queued_at": "2026-12-21T12:36:15+09:00"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-0001",
+   "source_name": "カゴメ 公式サイト",
+   "category_id": "SRC-CAT-FOOD",
+   "category_label": "食品・飲料メーカー",
+   "terms_status": "READ_ONLY",
+   "terms_url": "https://www.kagome.co.jp/info/siteguide.html",
+   "enabled": true,
+   "fetch_method": "BROWSER_OPEN",
+   "fetch_attempts_total": 1,
+   "fetch_success_total": 1,
+   "success_rate_total": 100.0,
+   "success_rate_rolling20": null,
+   "campaigns_found_total": 0,
+   "last_fetched_at": "2026-12-21T12:36:01+09:00",
+   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_error_at": null,
+   "last_error_summary": null
+  },
+  {
+   "source_id": "SRC-0002",
+   "source_name": "日清食品 公式サイト",
+   "category_id": "SRC-CAT-FOOD",
+   "category_label": "食品・飲料メーカー",
+   "terms_status": "UNKNOWN",
+   "terms_url": null,
+   "enabled": false,
+   "fetch_method": "RSS",
+   "fetch_attempts_total": 0,
+   "fetch_success_total": 0,
+   "success_rate_total": null,
+   "success_rate_rolling20": null,
+   "campaigns_found_total": 0,
+   "last_fetched_at": null,
+   "last_success_at": null,
+   "last_error_at": null,
+   "last_error_summary": null
+  },
+  {
+   "source_id": "SRC-0003",
+   "source_name": "サントリー 公式サイト",
+   "category_id": "SRC-CAT-FOOD",
+   "category_label": "食品・飲料メーカー",
+   "terms_status": "READ_ONLY",
+   "terms_url": "https://www.suntory.co.jp/group/sbs/terms/",
+   "enabled": true,
+   "fetch_method": "RSS",
+   "fetch_attempts_total": 1,
+   "fetch_success_total": 1,
+   "success_rate_total": 100.0,
+   "success_rate_rolling20": null,
+   "campaigns_found_total": 1,
+   "last_fetched_at": "2026-12-21T12:36:01+09:00",
+   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_error_at": null,
+   "last_error_summary": null
+  },
+  {
+   "source_id": "SRC-0004",
+   "source_name": "パナソニック 公式サイト",
+   "category_id": "SRC-CAT-APPLIANCE",
+   "category_label": "家電メーカー",
+   "terms_status": "READ_ONLY",
+   "terms_url": "https://channel.panasonic.com/jp/terms-of-use",
+   "enabled": true,
+   "fetch_method": "RSS",
+   "fetch_attempts_total": 1,
+   "fetch_success_total": 1,
+   "success_rate_total": 100.0,
+   "success_rate_rolling20": null,
+   "campaigns_found_total": 1,
+   "last_fetched_at": "2026-12-21T12:36:01+09:00",
+   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_error_at": null,
+   "last_error_summary": null
+  },
+  {
+   "source_id": "SRC-0005",
+   "source_name": "シャープ 公式サイト",
+   "category_id": "SRC-CAT-APPLIANCE",
+   "category_label": "家電メーカー",
+   "terms_status": "READ_ONLY",
+   "terms_url": "https://corporate.jp.sharp/policy-j.html",
+   "enabled": true,
+   "fetch_method": "RSS",
+   "fetch_attempts_total": 1,
+   "fetch_success_total": 1,
+   "success_rate_total": 100.0,
+   "success_rate_rolling20": null,
+   "campaigns_found_total": 1,
+   "last_fetched_at": "2026-12-21T12:36:01+09:00",
+   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_error_at": null,
+   "last_error_summary": null
+  },
+  {
+   "source_id": "SRC-0006",
+   "source_name": "資生堂 公式サイト",
+   "category_id": "SRC-CAT-BEAUTY",
+   "category_label": "化粧品・美容",
+   "terms_status": "READ_ONLY",
+   "terms_url": "https://www.shiseido.co.jp/beautykey/term_of_use/",
+   "enabled": true,
+   "fetch_method": "BROWSER_OPEN",
+   "fetch_attempts_total": 1,
+   "fetch_success_total": 1,
+   "success_rate_total": 100.0,
+   "success_rate_rolling20": null,
+   "campaigns_found_total": 0,
+   "last_fetched_at": "2026-12-21T12:36:01+09:00",
+   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_error_at": null,
+   "last_error_summary": null
+  },
+  {
+   "source_id": "SRC-0007",
+   "source_name": "花王 公式サイト",
+   "category_id": "SRC-CAT-BEAUTY",
+   "category_label": "化粧品・美容",
+   "terms_status": "READ_ONLY",
+   "terms_url": "https://www.kao.com/jp/terms-of-use/",
+   "enabled": true,
+   "fetch_method": "BROWSER_OPEN",
+   "fetch_attempts_total": 1,
+   "fetch_success_total": 1,
+   "success_rate_total": 100.0,
+   "success_rate_rolling20": null,
+   "campaigns_found_total": 0,
+   "last_fetched_at": "2026-12-21T12:36:01+09:00",
+   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_error_at": null,
+   "last_error_summary": null
+  },
+  {
+   "source_id": "SRC-0008",
+   "source_name": "セブン-イレブン 公式サイト",
+   "category_id": "SRC-CAT-RETAIL",
+   "category_label": "コンビニ・スーパー",
+   "terms_status": "READ_ONLY",
+   "terms_url": "https://www.sej.co.jp/rule_en.html",
+   "enabled": true,
+   "fetch_method": "RSS",
+   "fetch_attempts_total": 1,
+   "fetch_success_total": 1,
+   "success_rate_total": 100.0,
+   "success_rate_rolling20": null,
+   "campaigns_found_total": 3,
+   "last_fetched_at": "2026-12-21T12:36:01+09:00",
+   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_error_at": null,
+   "last_error_summary": null
+  },
+  {
+   "source_id": "SRC-0009",
+   "source_name": "ローソン 公式サイト",
+   "category_id": "SRC-CAT-RETAIL",
+   "category_label": "コンビニ・スーパー",
+   "terms_status": "READ_ONLY",
+   "terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
+   "enabled": true,
+   "fetch_method": "BROWSER_OPEN",
+   "fetch_attempts_total": 1,
+   "fetch_success_total": 1,
+   "success_rate_total": 100.0,
+   "success_rate_rolling20": null,
+   "campaigns_found_total": 8,
+   "last_fetched_at": "2026-12-21T12:36:01+09:00",
+   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_error_at": null,
+   "last_error_summary": null
+  },
+  {
+   "source_id": "SRC-0010",
+   "source_name": "楽天市場",
+   "category_id": "SRC-CAT-EC",
+   "category_label": "EC・通販",
+   "terms_status": "PROHIBITED",
+   "terms_url": "https://www.rakuten.co.jp/doc/info/rule/ichiba_shopping.html",
+   "enabled": false,
+   "fetch_method": "BROWSER_OPEN",
+   "fetch_attempts_total": 0,
+   "fetch_success_total": 0,
+   "success_rate_total": null,
+   "success_rate_rolling20": null,
+   "campaigns_found_total": 0,
+   "last_fetched_at": null,
+   "last_success_at": null,
+   "last_error_at": null,
+   "last_error_summary": null
+  },
+  {
+   "source_id": "SRC-0011",
+   "source_name": "Amazon.co.jp",
+   "category_id": "SRC-CAT-EC",
+   "category_label": "EC・通販",
+   "terms_status": "PROHIBITED",
+   "terms_url": "https://www.amazon.co.jp/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM",
+   "enabled": false,
+   "fetch_method": "BROWSER_OPEN",
+   "fetch_attempts_total": 0,
+   "fetch_success_total": 0,
+   "success_rate_total": null,
+   "success_rate_rolling20": null,
+   "campaigns_found_total": 0,
+   "last_fetched_at": null,
+   "last_success_at": null,
+   "last_error_at": null,
+   "last_error_summary": null
+  },
+  {
+   "source_id": "SRC-0012",
+   "source_name": "三井住友カード 公式サイト",
+   "category_id": "SRC-CAT-FINANCE",
+   "category_label": "クレジットカード・金融",
+   "terms_status": "UNKNOWN",
+   "terms_url": "https://www.smbc-card.com/mem/kiyaku/index.jsp",
+   "enabled": false,
+   "fetch_method": "RSS",
+   "fetch_attempts_total": 0,
+   "fetch_success_total": 0,
+   "success_rate_total": null,
+   "success_rate_rolling20": null,
+   "campaigns_found_total": 0,
+   "last_fetched_at": null,
+   "last_success_at": null,
+   "last_error_at": null,
+   "last_error_summary": null
+  },
+  {
+   "source_id": "SRC-0013",
+   "source_name": "JAL 公式サイト",
+   "category_id": "SRC-CAT-TRAVEL",
+   "category_label": "旅行・ホテル",
+   "terms_status": "READ_ONLY",
+   "terms_url": "https://www.jal.co.jp/jp/ja/footer/policy/",
+   "enabled": true,
+   "fetch_method": "BROWSER_OPEN",
+   "fetch_attempts_total": 1,
+   "fetch_success_total": 0,
+   "success_rate_total": 0.0,
+   "success_rate_rolling20": null,
+   "campaigns_found_total": 0,
+   "last_fetched_at": "2026-12-21T12:36:01+09:00",
+   "last_success_at": null,
+   "last_error_at": "2026-12-21T12:36:01+09:00",
+   "last_error_summary": "HTTP Error 403: Forbidden"
+  },
+  {
+   "source_id": "SRC-0014",
+   "source_name": "任天堂 公式サイト",
+   "category_id": "SRC-CAT-ENTAME",
+   "category_label": "エンタメ・ゲーム",
+   "terms_status": "READ_ONLY",
+   "terms_url": "https://www.nintendo.com/jp/about_hp.html",
+   "enabled": true,
+   "fetch_method": "RSS",
+   "fetch_attempts_total": 1,
+   "fetch_success_total": 1,
+   "success_rate_total": 100.0,
+   "success_rate_rolling20": null,
+   "campaigns_found_total": 1,
+   "last_fetched_at": "2026-12-21T12:36:01+09:00",
+   "last_success_at": "2026-12-21T12:36:01+09:00",
+   "last_error_at": null,
+   "last_error_summary": null
+  },
+  {
+   "source_id": "SRC-0015",
+   "source_name": "懸賞情報まとめサイト（候補・未選定）",
+   "category_id": "SRC-CAT-AGGREGATOR",
+   "category_label": "懸賞情報まとめサイト",
+   "terms_status": "UNKNOWN",
+   "terms_url": null,
+   "enabled": false,
+   "fetch_method": "MANUAL_URL",
+   "fetch_attempts_total": 0,
+   "fetch_success_total": 0,
+   "success_rate_total": null,
+   "success_rate_rolling20": null,
+   "campaigns_found_total": 0,
+   "last_fetched_at": null,
+   "last_success_at": null,
+   "last_error_at": null,
+   "last_error_summary": null
+  },
+  {
+   "source_id": "SRC-0016",
+   "source_name": "X 公開懸賞情報",
+   "category_id": "SRC-CAT-X",
+   "category_label": "X公開懸賞情報",
+   "terms_status": "UNKNOWN",
+   "terms_url": "https://x.com/ja/tos",
+   "enabled": false,
+   "fetch_method": "X_POST_FETCH",
+   "fetch_attempts_total": 0,
+   "fetch_success_total": 0,
+   "success_rate_total": null,
+   "success_rate_rolling20": null,
+   "campaigns_found_total": 0,
+   "last_fetched_at": null,
+   "last_success_at": null,
+   "last_error_at": null,
+   "last_error_summary": null
+  }
+ ],
+ "settings": {
+  "emergency_stop": false,
+  "discovery_enabled": true,
+  "platform_stop": {
+   "web": false,
+   "maker": false,
+   "questionnaire": false,
+   "x": false,
+   "instagram": false
+  }
+ },
+ "token_metrics": {
+  "generated_at": "2026-12-21T12:48:41+09:00",
+  "date": "2026-12-21",
+  "ai_calls": 0,
+  "ai_analyzed_count": 0,
+  "rule_based_count": 0,
+  "ai_skipped_count": 29,
+  "estimated_tokens": 0,
+  "measured_tokens": null,
+  "measured_tokens_note": "取得不可（パイプライン内にAI呼び出しがなく、実測する手段がない）",
+  "recent_days": [
+   {
+    "date": "2026-12-21",
+    "ai_calls": 0,
+    "ai_analyzed_count": 0,
+    "rule_based_count": 29,
+    "ai_skipped_count": 29,
+    "estimated_tokens": 0,
+    "measured_tokens": null,
+    "runs": 4
+   }
+  ]
+ },
+ "prize_summary": {
+  "total": 0
+ }
+}
