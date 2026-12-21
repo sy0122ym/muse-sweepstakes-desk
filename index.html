@@ -83,6 +83,34 @@
   .member .rmod{font-size:12px; color:var(--sub);}
   .member .rsum{font-size:12px; margin-top:6px; text-align:left;}
   .member .rlast{font-size:12px; color:var(--sub); margin-top:4px;}
+  /* 状態別アニメーション（画像自体は変えず CSS transform のみ。全体に控えめ） */
+  @keyframes animDone{0%,70%,100%{transform:translateY(0);}
+    78%{transform:translateY(-5px);} 85%{transform:translateY(0);}
+    91%{transform:translateY(-3px);} 97%{transform:translateY(0);}}
+  @keyframes animAwait{0%,100%{transform:rotate(-3deg);} 50%{transform:rotate(3deg);}}
+  @keyframes animError{0%,86%,100%{transform:translateX(0);}
+    89%{transform:translateX(-2px);} 92%{transform:translateX(2px);}
+    95%{transform:translateX(-2px);} 98%{transform:translateX(1px);}}
+  @keyframes animIdle{0%,100%{transform:scale(1);} 50%{transform:scale(1.03);}}
+  @keyframes animActive{0%,100%{transform:translateY(0);}
+    30%{transform:translateY(-7px);} 55%{transform:translateY(0);}
+    72%{transform:translateY(-4px);} 86%{transform:translateY(0);}}
+  @keyframes animBlink{0%,100%{opacity:1;} 50%{opacity:.2;}}
+  .member.st-done .imgs img{animation:animDone 4s ease-in-out infinite;}
+  .member.st-awaiting .imgs img{animation:animAwait 3s ease-in-out infinite;
+    transform-origin:center bottom;}
+  .member.st-error .imgs img{animation:animError 5s linear infinite;}
+  .member.st-idle .imgs img{animation:animIdle 5s ease-in-out infinite;}
+  .member.is-active{border-color:var(--blue); box-shadow:0 0 0 2px var(--blue-light);}
+  .member.is-active .imgs img{animation:animActive 1.2s ease-in-out infinite;}
+  .live-badge{display:inline-flex; align-items:center; gap:5px; background:#e2f3e8;
+    color:var(--ok); font-size:12px; font-weight:700; padding:2px 8px;
+    border-radius:10px; margin:1px 2px 1px 0;}
+  .live-dot{width:8px; height:8px; border-radius:50%; background:var(--ok);
+    animation:animBlink 1s ease-in-out infinite;}
+  @media (prefers-reduced-motion: reduce){
+    .member .imgs img, .live-dot{animation:none !important;}
+  }
 </style>
 </head>
 <body>
@@ -101,7 +129,7 @@
 
   <div id="viewDash">
     <section class="card"><h2>チーム</h2><div class="team" id="teamCards"></div>
-      <p class="note">状態アイコン: 完了／待機中／確認待ち／エラーを各メンバーの右下に表示しています。状態とサマリは台帳の実績ログから自動生成しています。</p></section>
+      <p class="note">状態アイコン: 完了／待機中／確認待ち／エラーを各メンバーの右下に表示しています。状態とサマリは台帳の実績ログから自動生成しています。キャラは状態に合わせて控えめに動きます（直近10分以内に実行したメンバーは「稼働中」表示）。画面は60秒ごとにチームとサマリーだけを自動更新します。</p></section>
     <section class="card"><h2>サマリー</h2><div class="kpis" id="kpis"></div></section>
     <section class="card"><h2>賞品ジャンル別</h2><div id="genreCounts"></div></section>
     <section class="card"><h2>品質分類の内訳</h2><div id="qualityCounts"></div></section>
@@ -168,24 +196,39 @@ function bucketLabel(b){
     LATER:"7日より先", EXPIRED:"期限切れ", UNKNOWN:"締切未取得"}[b] || b || "未取得";
 }
 
+function activeRoleKey(){
+  // 最も新しい last_run_at が10分以内なら、その役を「稼働中」とみなす
+  const team = DATA.team || [];
+  let bestKey = null, bestT = -Infinity;
+  team.forEach(m => {
+    const t = Date.parse(m.last_run_at || "");
+    if(!Number.isNaN(t) && t > bestT){ bestT = t; bestKey = m.role_id || m.name; }
+  });
+  if(bestKey === null) return null;
+  return (Date.now() - bestT <= 10*60*1000) ? bestKey : null;
+}
+
 function renderTeam(){
   const team = DATA.team || [];
   const statusLabel = {done:"完了", idle:"待機中", awaiting:"確認待ち", error:"エラー"};
   const statusCls = {done:"ok", idle:"gray", awaiting:"warn", error:"bad"};
-  $("teamCards").innerHTML = team.length ? team.map(m =>
-    '<div class="member"><div class="imgs">'
+  const activeKey = activeRoleKey();
+  $("teamCards").innerHTML = team.length ? team.map(m => {
+    const isActive = activeKey !== null && (m.role_id || m.name) === activeKey;
+    return '<div class="member st-'+esc(m.status||"idle")+(isActive ? " is-active" : "")+'"><div class="imgs">'
     + '<img class="role" src="'+esc(m.icon)+'" alt="'+esc(m.name)+'">'
     + '<img class="stat" src="'+esc(m.status_icon)+'" alt="'+esc(statusLabel[m.status]||m.status)+'">'
     + '</div><div class="rname">'+esc(m.name)+"</div>"
     + '<div class="rmod">'+esc(m.module)+"</div>"
-    + "<div>"+badge(statusLabel[m.status]||m.status, statusCls[m.status]||"gray")+"</div>"
+    + "<div>"+badge(statusLabel[m.status]||m.status, statusCls[m.status]||"gray")
+    + (isActive ? ' <span class="live-badge"><span class="live-dot"></span>稼働中</span>' : "")
+    + "</div>"
     + '<div class="rsum">'+esc(m.summary)+"</div>"
-    + '<div class="rlast">最終実行: '+esc(m.last_run_at)+"</div></div>"
-  ).join("") : '<p class="empty">チーム情報がありません</p>';
+    + '<div class="rlast">最終実行: '+esc(m.last_run_at)+"</div></div>";
+  }).join("") : '<p class="empty">チーム情報がありません</p>';
 }
 
-function renderDashboard(){
-  renderTeam();
+function renderKpis(){
   const k = DATA.kpi || {};
   const urg = (k.deadline_urgent_24h||0) + (k.deadline_within_3d||0) + (k.deadline_within_7d||0);
   const cards = [
@@ -195,6 +238,11 @@ function renderDashboard(){
   ];
   $("kpis").innerHTML = cards.map(([l,n]) =>
     '<div class="kpi"><div class="num">'+esc(n)+'</div><div class="lbl">'+l+"</div></div>").join("");
+}
+
+function renderDashboard(){
+  renderTeam();
+  renderKpis();
 
   const counts = (key) => {
     const m = new Map();
@@ -392,7 +440,19 @@ async function load(bust){
       + esc(e.message) + "<br>時間をおいて「今すぐ更新」を押してください。</div>";
   }
 }
+async function refreshDynamic(){
+  // 60秒ごとの自動更新: チームとKPIだけを差し替え、スクロール位置・絞り込み状態は維持する
+  try{
+    const res = await fetch("data.json?t=" + Date.now(), {cache:"no-store"});
+    if(!res.ok) return;
+    DATA = await res.json();
+    $("genAt").textContent = DATA.generated_at || "未取得";
+    renderTeam(); renderKpis();
+  }catch(e){ /* 自動更新の失敗は静かに無視する（手動の「今すぐ更新」で再試行できる） */ }
+}
+
 load(false);
+setInterval(refreshDynamic, 60000);
 </script>
 </body>
 </html>
