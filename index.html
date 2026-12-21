@@ -13,19 +13,31 @@
   *{box-sizing:border-box; margin:0; padding:0;}
   html{-webkit-text-size-adjust:100%;}
   body{font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;
-    background:var(--bg); color:var(--ink); font-size:16px; line-height:1.5;}
+    background:var(--bg); color:var(--ink); font-size:16px; line-height:1.5;
+    overflow-x:hidden;}
+  img{max-width:100%;}
   header{background:var(--blue-dark); color:#fff; padding:14px 16px;}
   header h1{font-size:19px; font-weight:700;}
   header .meta{font-size:12px; opacity:.85; margin-top:2px;}
   main{max-width:1080px; margin:0 auto; padding:12px;}
-  .tabs{display:flex; gap:8px; margin:4px 0 14px; flex-wrap:wrap;}
-  .tab{min-height:44px; padding:10px 16px; border:1px solid var(--blue);
-    background:#fff; color:var(--blue-dark); border-radius:22px; font-size:15px;
-    cursor:pointer; flex:1 1 auto;}
-  .tab.active{background:var(--blue); color:#fff; font-weight:700;}
-  .refresh{min-height:44px; padding:10px 16px; border:1px solid var(--blue);
+  .refresh{min-height:48px; padding:10px 16px; border:1px solid var(--blue);
     background:var(--blue-light); color:var(--blue-dark); border-radius:22px;
-    font-size:15px; cursor:pointer; width:100%; margin-bottom:14px;}
+    font-size:15px; cursor:pointer; width:100%; margin-bottom:6px;}
+  /* 固定タブバー（横スクロールで全タブに届く。折り返して潰れない） */
+  .tabbar{position:sticky; top:0; z-index:60; background:var(--bg);
+    padding:8px 0; margin-bottom:8px;}
+  .tabs{display:flex; gap:8px; flex-wrap:nowrap; overflow-x:auto;
+    -webkit-overflow-scrolling:touch; scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab{flex:0 0 auto; min-height:48px; padding:10px 16px; border:1px solid var(--blue);
+    background:#fff; color:var(--blue-dark); border-radius:24px; font-size:14px;
+    cursor:pointer; font-family:inherit; white-space:nowrap;
+    display:inline-flex; align-items:center; gap:6px;}
+  .tab.active{background:var(--blue); color:#fff; font-weight:700;}
+  .tab .cnt{display:inline-block; min-width:22px; text-align:center;
+    font-size:12px; font-weight:700; padding:1px 6px; border-radius:10px;
+    background:var(--warn); color:#fff;}
+  .tab.active .cnt{background:#fff; color:var(--blue-dark);}
   section.card{background:#fff; border:1px solid var(--line); border-radius:10px;
     padding:14px; margin-bottom:14px;}
   section.card h2{font-size:16px; color:var(--blue-dark);
@@ -36,7 +48,7 @@
   .kpi .lbl{font-size:12px; color:var(--sub);}
   table{width:100%; border-collapse:collapse; font-size:14px;}
   th,td{border-bottom:1px solid var(--line); padding:7px 6px; text-align:left;
-    vertical-align:top; word-break:break-word;}
+    vertical-align:top; overflow-wrap:anywhere;}
   th{color:var(--blue-dark); font-size:12px; background:#f0f6fc;}
   .badge{display:inline-block; font-size:12px; padding:2px 8px; border-radius:10px;
     background:var(--blue-light); color:var(--blue-dark); margin:1px 2px 1px 0;}
@@ -47,25 +59,31 @@
   .filters{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
     gap:10px; margin-bottom:12px;}
   .filters label{font-size:12px; color:var(--sub); display:block;}
-  .filters select,.filters input{width:100%; min-height:44px; font-size:15px;
+  .filters select,.filters input{width:100%; min-height:48px; font-size:15px;
     border:1px solid var(--line); border-radius:6px; padding:6px; background:#fff;}
   .camp{border:1px solid var(--line); border-radius:10px; padding:12px; margin-bottom:12px; background:#fff;}
-  .camp h3{font-size:16px; margin-bottom:6px;}
+  .camp h3{font-size:16px; margin-bottom:6px; overflow-wrap:anywhere;}
   .camp h3 a{color:var(--blue-dark); text-decoration:none;}
-  .camp .row{font-size:14px; margin:3px 0;}
+  .camp .row{font-size:14px; margin:3px 0; overflow-wrap:anywhere;}
   .camp .row .k{color:var(--sub); font-size:12px; display:inline-block; min-width:74px;}
   details{margin-top:8px;}
   summary{min-height:44px; display:flex; align-items:center; cursor:pointer;
     color:var(--blue-dark); font-size:14px;}
   .scorebar{display:flex; flex-wrap:wrap; gap:4px; margin-top:4px;}
   .scorebar span{font-size:12px; background:#f0f6fc; border:1px solid var(--line);
-    border-radius:6px; padding:3px 7px;}
+    border-radius:6px; padding:3px 7px; overflow-wrap:anywhere;}
   .actions{display:flex; gap:10px; margin-top:12px; flex-wrap:wrap;}
-  .actions a{flex:1 1 140px; min-height:44px; display:flex; align-items:center;
+  .actions button{flex:1 1 140px; min-height:48px; display:flex; align-items:center;
     justify-content:center; border-radius:8px; font-size:15px; font-weight:700;
-    text-decoration:none; padding:10px;}
-  .btn-check{background:var(--ok); color:#fff;}
+    padding:10px; cursor:pointer; font-family:inherit;}
+  .actions button:disabled{opacity:.55; cursor:default;}
+  .btn-check{background:var(--ok); color:#fff; border:none;}
   .btn-skip{background:#fff; color:var(--gray); border:2px solid var(--gray);}
+  .recorded{margin-top:12px; padding:10px 12px; border-radius:8px;
+    background:#e2f3e8; color:var(--ok); font-weight:700; font-size:14px;}
+  .recorded.skip{background:#e8edf1; color:var(--gray);}
+  .recorded .note{font-weight:400;}
+  .acterr{color:var(--bad); font-size:13px; margin-top:6px; min-height:0;}
   .note{font-size:12px; color:var(--sub); margin-top:6px;}
   .err{background:#fbe4e2; border:1px solid var(--bad); color:var(--bad);
     border-radius:10px; padding:16px; font-size:15px;}
@@ -79,11 +97,11 @@
   .member .imgs{position:relative; display:block; margin:0 auto; width:80px; height:110px;}
   .member img.role{width:100%; height:100%; object-fit:contain;
     object-position:center bottom; display:block;}
-  .member img.stat{position:absolute; right:-14px; bottom:0; width:44px; height:66px;
+  .member img.stat{position:absolute; right:-8px; bottom:0; width:44px; height:66px;
     object-fit:contain; object-position:center bottom;}
   .member .rname{font-weight:700; color:var(--blue-dark); margin-top:6px; font-size:15px;}
   .member .rmod{font-size:12px; color:var(--sub);}
-  .member .rsum{font-size:12px; margin-top:6px; text-align:left;}
+  .member .rsum{font-size:12px; margin-top:6px; text-align:left; overflow-wrap:anywhere;}
   .member .rlast{font-size:12px; color:var(--sub); margin-top:4px;}
   /* 状態別アニメーション（画像自体は変えず CSS transform のみ。全体に控えめ） */
   @keyframes animDone{0%,70%,100%{transform:translateY(0);}
@@ -113,6 +131,21 @@
   @media (prefers-reduced-motion: reduce){
     .member .imgs img, .live-dot{animation:none !important;}
   }
+  /* スマホ（幅640px以下）: 表はカード化、チームは2列グリッドに固定 */
+  @media (max-width:640px){
+    .team{display:grid; grid-template-columns:1fr 1fr;}
+    .member{max-width:none;}
+    table.wide, table.wide tbody, table.wide tr, table.wide td{display:block; width:100%;}
+    table.wide thead{display:none;}
+    table.wide tr{border:1px solid var(--line); border-radius:8px;
+      margin-bottom:8px; padding:8px 10px; background:#fff;}
+    table.wide td{border-bottom:none; padding:3px 0;}
+    table.wide td::before{content:attr(data-label); display:block;
+      font-size:12px; color:var(--sub); font-weight:700;}
+    .kpis{grid-template-columns:1fr 1fr;}
+    .filters{grid-template-columns:1fr 1fr;}
+    section.card{padding:12px;}
+  }
 </style>
 </head>
 <body>
@@ -122,32 +155,33 @@
 </header>
 <main>
   <button class="refresh" id="refreshBtn" type="button">今すぐ更新（データを再読み込み）</button>
-  <div class="tabs" role="tablist">
-    <button class="tab active" id="tabDash" type="button">ダッシュボード</button>
-    <button class="tab" id="tabQueue" type="button">確認待ちキュー</button>
-    <button class="tab" id="tabList" type="button">候補一覧</button>
+  <div class="tabbar">
+    <div class="tabs" role="tablist">
+      <button class="tab active" id="tabMain" type="button">概要</button>
+      <button class="tab" id="tabQueue" type="button">確認待ち<span class="cnt hidden" id="queueCnt"></span></button>
+      <button class="tab" id="tabList" type="button">候補一覧</button>
+      <button class="tab" id="tabSources" type="button">情報源</button>
+      <button class="tab" id="tabOps" type="button">運用</button>
+    </div>
   </div>
   <div id="errorBox"></div>
 
-  <div id="viewDash">
+  <div id="viewMain">
     <section class="card"><h2>チーム</h2><div class="team" id="teamCards"></div>
-      <p class="note">状態アイコン: 完了／待機中／確認待ち／エラーを各メンバーの右下に表示しています。状態とサマリは台帳の実績ログから自動生成しています。キャラは状態に合わせて控えめに動きます（直近10分以内に実行したメンバーは「稼働中」表示）。画面は60秒ごとにチームとサマリーだけを自動更新します。</p></section>
+      <p class="note">状態アイコン: 完了／待機中／確認待ち／エラーを各メンバーの右下に表示しています。状態とサマリは台帳の実績ログから自動生成しています。キャラは状態に合わせて控えめに動きます（直近10分以内に実行したメンバーは「稼働中」表示）。画面は60秒ごとに自動更新します。</p></section>
     <section class="card"><h2>サマリー</h2><div class="kpis" id="kpis"></div></section>
     <section class="card"><h2>賞品ジャンル別</h2><div id="genreCounts"></div></section>
     <section class="card"><h2>品質分類の内訳</h2><div id="qualityCounts"></div></section>
-    <section class="card"><h2>スコアランキング（上位10件）</h2><div id="ranking"></div></section>
-    <section class="card"><h2>情報源別の収集成功率</h2><div id="sourceTable"></div></section>
-    <section class="card"><h2>エラー・停止状況</h2><div id="systemStatus"></div></section>
-    <section class="card"><h2>当選状況</h2><div id="prizeStatus"></div></section>
-    <section class="card"><h2>運用コスト（トークン最適化）</h2><div id="tokenPanel"></div></section>
   </div>
 
   <div id="viewQueue" class="hidden">
-    <p class="note" style="margin-bottom:10px;">確認待ちの候補です。「確認済み」または「見送り」を押すと GitHub の Issue 作成画面が開きます。<strong>GitHubで送信を押すと記録されます</strong>（送信した内容は次回サイクルで台帳に反映されます）。</p>
+    <p class="note" style="margin-bottom:10px;">確認待ちの候補です。<strong>「確認済みにする」または「見送る」を押すだけで記録されます</strong>（記録は次回サイクルで台帳に反映されます）。ワンタップ記録が使えない場合は、自動で GitHub の Issue 作成画面が開きます（その場合は GitHub で送信を押してください）。</p>
+    <p class="note" id="queueSummary" style="margin-bottom:10px;"></p>
     <div id="queueList"></div>
   </div>
 
   <div id="viewList" class="hidden">
+    <section class="card"><h2>スコアランキング（上位10件）</h2><div id="ranking"></div></section>
     <section class="card"><h2>絞り込み</h2>
       <div class="filters">
         <div><label for="fGenre">賞品ジャンル</label><select id="fGenre"></select></div>
@@ -166,6 +200,16 @@
     </section>
     <div id="campList"></div>
   </div>
+
+  <div id="viewSources" class="hidden">
+    <section class="card"><h2>情報源別の収集成功率</h2><div id="sourceTable"></div></section>
+    <section class="card"><h2>エラー・停止状況</h2><div id="systemStatus"></div></section>
+  </div>
+
+  <div id="viewOps" class="hidden">
+    <section class="card"><h2>運用コスト（トークン最適化）</h2><div id="tokenPanel"></div></section>
+    <section class="card"><h2>当選状況</h2><div id="prizeStatus"></div></section>
+  </div>
 </main>
 <footer>
   データは MUSE SWEEPSTAKES ENGINE の台帳から自動生成されています。応募の実行はこの画面からは行いません（Phase 4 は別途承認が必要）。
@@ -174,12 +218,43 @@
 <script>
 "use strict";
 const ISSUE_NEW = "https://github.com/sy0122ym/muse-sweepstakes/issues/new";
+const LS_KEY = "muse-sw-reviewed-v1";
 let DATA = null;
 
 const $ = id => document.getElementById(id);
 const esc = s => (s === null || s === undefined || s === "") ? "未取得"
   : String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const val = s => (s === null || s === undefined || s === "") ? null : s;
+
+/* ---- ワンタップ記録のローカル保存（二重押し防止） ---- */
+function loadReviewed(){
+  try{ return JSON.parse(localStorage.getItem(LS_KEY) || "{}") || {}; }
+  catch(e){ return {}; }
+}
+function saveReviewed(m){
+  try{ localStorage.setItem(LS_KEY, JSON.stringify(m)); }catch(e){}
+}
+function pendingIds(){
+  return DATA && Array.isArray(DATA.approval_queue)
+    ? DATA.approval_queue.map(q => q.campaign_id) : [];
+}
+function remainingCount(){
+  const rec = loadReviewed();
+  return pendingIds().filter(id => !rec[id]).length;
+}
+function recordedPendingCount(){
+  const rec = loadReviewed();
+  return pendingIds().filter(id => rec[id]).length;
+}
+function updateQueueCounts(){
+  const rem = remainingCount(), done = recordedPendingCount();
+  const cnt = $("queueCnt");
+  if(rem > 0){ cnt.textContent = rem; cnt.classList.remove("hidden"); }
+  else{ cnt.classList.add("hidden"); }
+  $("queueSummary").textContent = pendingIds().length
+    ? "未対応 " + rem + "件 ／ 記録済み " + done + "件（全" + pendingIds().length + "件）"
+    : "";
+}
 
 function badge(text, cls){ return '<span class="badge '+(cls||"")+'">'+esc(text)+"</span>"; }
 function qualityBadge(q){
@@ -233,16 +308,18 @@ function renderTeam(){
 function renderKpis(){
   const k = DATA.kpi || {};
   const urg = (k.deadline_urgent_24h||0) + (k.deadline_within_3d||0) + (k.deadline_within_7d||0);
+  // 手動確認待ちは、この画面で記録済みにした分をその場で差し引いて表示する
+  const manual = Array.isArray(DATA.approval_queue) ? remainingCount() : k.manual_required_count;
   const cards = [
     ["累計候補", k.campaigns_total], ["今日の新着", k.new_discovered_today],
-    ["応募可能候補", k.auto_candidate_count], ["手動確認待ち", k.manual_required_count],
+    ["応募可能候補", k.auto_candidate_count], ["手動確認待ち", manual],
     ["締切間近（7日以内）", urg], ["重複除外（累計）", k.duplicate_excluded_total],
   ];
   $("kpis").innerHTML = cards.map(([l,n]) =>
     '<div class="kpi"><div class="num">'+esc(n)+'</div><div class="lbl">'+l+"</div></div>").join("");
 }
 
-function renderDashboard(){
+function renderMain(){
   renderTeam();
   renderKpis();
 
@@ -259,26 +336,30 @@ function renderDashboard(){
     NEWS_ONLY:"NEWS_ONLY（ニュース・告知）", NOT_A_CAMPAIGN:"NOT_A_CAMPAIGN（懸賞ではない）"};
   const qc = counts("quality_class").map(([a,b]) => [qmap[a] || ("未分類（"+a+"）"), b]);
   $("qualityCounts").innerHTML = tbl(qc);
+}
 
+function renderListExtras(){
   const ranked = [...DATA.campaigns]
     .filter(c => typeof c.score_total === "number")
     .sort((a,b)=>b.score_total-a.score_total).slice(0,10);
   $("ranking").innerHTML = ranked.length
-    ? "<table><thead><tr><th>スコア</th><th>候補</th><th>主催者</th><th>状態</th></tr></thead><tbody>"
-      + ranked.map(c => "<tr><td><strong>"+c.score_total+"</strong></td><td>"+esc(c.title)
-        +"</td><td>"+esc(c.organizer)+"</td><td>"+stateBadge(c.state)+"</td></tr>").join("")
+    ? '<table class="wide"><thead><tr><th>スコア</th><th>候補</th><th>主催者</th><th>状態</th></tr></thead><tbody>'
+      + ranked.map(c => '<tr><td data-label="スコア"><strong>'+c.score_total+'</strong></td><td data-label="候補">'+esc(c.title)
+        +'</td><td data-label="主催者">'+esc(c.organizer)+'</td><td data-label="状態">'+stateBadge(c.state)+"</td></tr>").join("")
       + "</tbody></table>"
     : '<p class="empty">スコア付きの候補がありません</p>';
+}
 
+function renderSources(){
   $("sourceTable").innerHTML =
-    "<table><thead><tr><th>情報源</th><th>規約</th><th>成功率</th><th>発見</th><th>直近エラー</th></tr></thead><tbody>"
+    '<table class="wide"><thead><tr><th>情報源</th><th>規約</th><th>成功率</th><th>発見</th><th>直近エラー</th></tr></thead><tbody>'
     + DATA.sources.map(s => {
         const rate = (s.success_rate_total === null || s.success_rate_total === undefined)
           ? "未取得" : (Math.round(s.success_rate_total*10)/10)+"%";
         const t = s.terms_status === "READ_ONLY" || s.terms_status === "ALLOWED" ? badge(s.terms_status,"ok")
           : s.terms_status === "PROHIBITED" ? badge(s.terms_status,"bad") : badge(s.terms_status||"UNKNOWN","gray");
-        return "<tr><td>"+esc(s.source_name)+"</td><td>"+t+"</td><td>"+rate
-          +"</td><td>"+esc(s.campaigns_found_total)+"</td><td>"+esc(s.last_error_summary)+"</td></tr>";
+        return '<tr><td data-label="情報源">'+esc(s.source_name)+'</td><td data-label="規約">'+t+'</td><td data-label="成功率">'+rate
+          +'</td><td data-label="発見">'+esc(s.campaigns_found_total)+'</td><td data-label="直近エラー">'+esc(s.last_error_summary)+"</td></tr>";
       }).join("") + "</tbody></table>";
 
   const st = DATA.settings || {};
@@ -291,7 +372,9 @@ function renderDashboard(){
         +"（"+esc(s.last_error_at)+"）</p>").join("")
     : "<p>直近エラー: なし</p>";
   $("systemStatus").innerHTML = sys;
+}
 
+function renderOps(){
   $("prizeStatus").innerHTML = "<p>当選・落選・受取の記録: <strong>"
     + esc((DATA.prize_summary||{}).total) + "件</strong></p>"
     + (((DATA.prize_summary||{}).total||0) === 0 ? '<p class="note">まだ記録はありません。</p>' : "");
@@ -312,6 +395,10 @@ function renderDashboard(){
       ? '<p class="note">日次推移（直近）: ' + t.recent_days.map(d =>
           esc(d.date)+": AI "+esc(d.ai_calls)+"回 / ルール "+esc(d.rule_based_count)
           +"件 / スキップ "+esc(d.ai_skipped_count)+"件").join("、") + "</p>" : "");
+}
+
+function renderDashboard(){
+  renderMain(); renderListExtras(); renderSources(); renderOps();
 }
 
 function scoreBreakdown(c){
@@ -364,29 +451,81 @@ function campaignCard(c, withActions){
     h += '<div class="row"><span class="k">注意フラグ</span>'+c.fraud_flags.map(esc).join("／")+"</div>";
   h += "</details>";
   if(withActions){
-    h += '<div class="actions">'
-      + '<a class="btn-check" target="_blank" rel="noopener" href="'+issueUrl(c,"CHECKED")+'">確認済みにする</a>'
-      + '<a class="btn-skip" target="_blank" rel="noopener" href="'+issueUrl(c,"SKIP")+'">見送る</a>'
-      + "</div>"
-      + '<p class="note">GitHubで送信を押すと記録されます（GitHubログインが必要です）。</p>';
+    const rec = loadReviewed()[c.campaign_id];
+    if(rec){
+      h += '<div class="recorded'+(rec.action === "SKIP" ? " skip" : "")+'">記録済み：'
+        + (rec.action === "SKIP" ? "見送り" : "確認済み")
+        + (rec.via === "fallback" ? "（GitHubで送信すると反映されます）" : "")
+        + '<div class="note">次回サイクルで台帳に反映されます。</div></div>';
+    }else{
+      h += '<div class="actions">'
+        + '<button type="button" class="btn-check" data-act="CHECKED" data-cid="'+esc(c.campaign_id)+'">確認済みにする</button>'
+        + '<button type="button" class="btn-skip" data-act="SKIP" data-cid="'+esc(c.campaign_id)+'">見送る</button>'
+        + "</div>"
+        + '<div class="acterr" data-err-for="'+esc(c.campaign_id)+'"></div>'
+        + '<p class="note">押すだけで記録されます（次回サイクルで台帳に反映されます）。</p>';
+    }
   }
   h += "</article>";
   return h;
 }
 
 function renderQueue(){
-  const pending = new Set(DATA.approval_queue.map(q => q.campaign_id));
+  const pending = new Set(pendingIds());
   const list = DATA.campaigns.filter(c => pending.has(c.campaign_id));
   $("queueList").innerHTML = list.length
     ? list.map(c => campaignCard(c, true)).join("")
     : '<section class="card"><p class="empty">確認待ちの候補はありません</p></section>';
+  updateQueueCounts();
+  renderKpis();
 }
+
+/* ---- ワンタップ記録（/api/review → 失敗時は Issue 起票リンクへ） ---- */
+function markRecorded(cid, action, via){
+  const rec = loadReviewed();
+  rec[cid] = { action, via, at: new Date().toISOString() };
+  saveReviewed(rec);
+  renderQueue();
+}
+async function handleReview(btn){
+  const cid = btn.getAttribute("data-cid");
+  const action = btn.getAttribute("data-act");
+  const card = btn.closest(".camp");
+  const btns = card ? card.querySelectorAll("button[data-act]") : [];
+  btns.forEach(b => { b.disabled = true; });
+  const errBox = card ? card.querySelector("[data-err-for]") : null;
+  if(errBox) errBox.textContent = "";
+  try{
+    const res = await fetch("/api/review", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ campaign_id: cid, action }),
+    });
+    if(res.ok){ markRecorded(cid, action, "api"); return; }
+    if(res.status === 503 || res.status === 404){
+      // ワンタップ記録が未設定・未配置の場合は従来方式にフォールバック
+      const c = (DATA.campaigns || []).find(x => x.campaign_id === cid);
+      if(c) window.open(issueUrl(c, action), "_blank", "noopener");
+      markRecorded(cid, action, "fallback");
+      return;
+    }
+    throw new Error("HTTP " + res.status);
+  }catch(e){
+    btns.forEach(b => { b.disabled = false; });
+    if(errBox) errBox.textContent = "記録に失敗しました（" + e.message + "）。時間をおいてもう一度押してください。";
+  }
+}
+document.addEventListener("click", (ev) => {
+  const btn = ev.target.closest ? ev.target.closest("button[data-act]") : null;
+  if(btn) handleReview(btn);
+});
 
 function fillSelect(id, values){
   const el = $(id);
   el.innerHTML = '<option value="">指定なし</option>'
     + [...values].sort().map(v => '<option value="'+esc(v)+'">'+esc(v)+"</option>").join("");
 }
+const FILTER_IDS = ["fGenre","fBucket","fScore","fOrg","fMethod","fState","fQuality","fSource"];
 function initFilters(){
   const uniq = key => new Set(DATA.campaigns.map(c => val(c[key])).filter(Boolean));
   fillSelect("fGenre", uniq("prize_genre"));
@@ -396,8 +535,21 @@ function initFilters(){
   fillSelect("fState", uniq("state"));
   fillSelect("fQuality", uniq("quality_class"));
   fillSelect("fSource", uniq("source_name"));
-  ["fGenre","fBucket","fScore","fOrg","fMethod","fState","fQuality","fSource"]
-    .forEach(id => $(id).addEventListener("change", renderList));
+  FILTER_IDS.forEach(id => {
+    const el = $(id);
+    if(!el.dataset.bound){ el.addEventListener("change", renderList); el.dataset.bound = "1"; }
+  });
+}
+function captureFilters(){
+  const out = {};
+  FILTER_IDS.forEach(id => { const el = $(id); if(el) out[id] = el.value; });
+  return out;
+}
+function restoreFilters(saved){
+  FILTER_IDS.forEach(id => {
+    const el = $(id);
+    if(el && saved[id] && [...el.options].some(o => o.value === saved[id])) el.value = saved[id];
+  });
 }
 function renderList(){
   const g=$("fGenre").value, b=$("fBucket").value, sc=$("fScore").value,
@@ -418,15 +570,22 @@ function renderList(){
     : '<section class="card"><p class="empty">条件に合う候補はありません</p></section>';
 }
 
+function renderAll(preserveFilters){
+  const saved = preserveFilters ? captureFilters() : null;
+  renderDashboard(); renderQueue(); initFilters();
+  if(saved) restoreFilters(saved);
+  renderList();
+}
+
 function showTab(name){
-  ["Dash","Queue","List"].forEach(n => {
+  ["Main","Queue","List","Sources","Ops"].forEach(n => {
     $("view"+n).classList.toggle("hidden", n !== name);
     $("tab"+n).classList.toggle("active", n === name);
   });
 }
-$("tabDash").addEventListener("click", () => showTab("Dash"));
-$("tabQueue").addEventListener("click", () => showTab("Queue"));
-$("tabList").addEventListener("click", () => showTab("List"));
+["Main","Queue","List","Sources","Ops"].forEach(n => {
+  $("tab"+n).addEventListener("click", () => showTab(n));
+});
 $("refreshBtn").addEventListener("click", () => load(true));
 
 async function load(bust){
@@ -436,20 +595,21 @@ async function load(bust){
     if(!res.ok) throw new Error("data.json を読み込めませんでした（HTTP " + res.status + "）");
     DATA = await res.json();
     $("genAt").textContent = DATA.generated_at || "未取得";
-    renderDashboard(); renderQueue(); initFilters(); renderList();
+    renderAll(false);
   }catch(e){
     $("errorBox").innerHTML = '<div class="err">データの読み込みに失敗しました: '
       + esc(e.message) + "<br>時間をおいて「今すぐ更新」を押してください。</div>";
   }
 }
 async function refreshDynamic(){
-  // 60秒ごとの自動更新: チームとKPIだけを差し替え、スクロール位置・絞り込み状態は維持する
+  // 60秒ごとの自動更新: 全ビューを再描画するが、絞り込み状態とタブ・スクロール位置は維持する
   try{
     const res = await fetch("data.json?t=" + Date.now(), {cache:"no-store"});
     if(!res.ok) return;
+    const had = DATA !== null;
     DATA = await res.json();
     $("genAt").textContent = DATA.generated_at || "未取得";
-    renderTeam(); renderKpis();
+    renderAll(had);
   }catch(e){ /* 自動更新の失敗は静かに無視する（手動の「今すぐ更新」で再試行できる） */ }
 }
 
