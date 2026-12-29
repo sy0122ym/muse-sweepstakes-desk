@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T14:37:23+09:00",
+ "generated_at": "2026-12-29T17:37:28+09:00",
  "mode": "prod",
  "kpi": {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T14:36:07+09:00",
+  "generated_at": "2026-12-29T17:36:08+09:00",
   "new_discovered_today": 0,
   "campaigns_total": 17,
   "valid_campaigns": 16,
-  "duplicate_excluded_total": 997,
+  "duplicate_excluded_total": 1011,
   "duplicate_by_reason": {
-   "url": 997,
+   "url": 1011,
    "composite": 0
   },
   "deadline_buckets": {
@@ -191,7 +191,7 @@
     "懸賞ではない情報（応募・抽選の実体が確認できない）"
    ],
    "classification_missing": [],
-   "verify_status": "ok",
+   "verify_status": "unverifiable",
    "source_id": "SRC-0004",
    "source_name": "パナソニック 公式サイト",
    "source_terms_status": "READ_ONLY",
@@ -263,21 +263,25 @@
    "quality_reasons": [
     "協賛・開催告知・リリース型のページで応募導線が確認できない"
    ],
-   "category": "EXCLUDED",
-   "entry_method_class": "UNKNOWN",
+   "category": "ARTICLE_LIBRARY",
+   "entry_method_class": "OTHER",
    "entry_url": null,
-   "method_flow": "応募方法が未取得のため候補にしない",
+   "method_flow": "方式を確認のうえ個別に手順を提示する",
    "classification_reasons": [
-    "懸賞ではない情報（応募・抽選の実体が確認できない）"
+    "応募条件未確認: 現在応募可能である根拠・応募締切・実際の応募先URL"
    ],
-   "classification_missing": [],
+   "classification_missing": [
+    "現在応募可能である根拠",
+    "応募締切",
+    "実際の応募先URL"
+   ],
    "verify_status": "ok",
    "source_id": "SRC-0005",
    "source_name": "シャープ 公式サイト",
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://corporate.jp.sharp/policy-j.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-29T14:35:40+09:00"
+   "last_seen_at": "2026-12-29T17:35:44+09:00"
   },
   {
    "campaign_id": "SW-0004",
@@ -359,7 +363,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.sej.co.jp/rule_en.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-29T14:35:40+09:00"
+   "last_seen_at": "2026-12-29T17:35:44+09:00"
   },
   {
    "campaign_id": "SW-0005",
@@ -439,7 +443,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.sej.co.jp/rule_en.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-29T14:35:40+09:00"
+   "last_seen_at": "2026-12-29T17:35:44+09:00"
   },
   {
    "campaign_id": "SW-0006",
@@ -519,7 +523,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.sej.co.jp/rule_en.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-29T14:35:40+09:00"
+   "last_seen_at": "2026-12-29T17:35:44+09:00"
   },
   {
    "campaign_id": "SW-0007",
@@ -599,7 +603,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-29T14:35:40+09:00"
+   "last_seen_at": "2026-12-29T17:35:44+09:00"
   },
   {
    "campaign_id": "SW-0008",
@@ -680,7 +684,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-29T14:35:40+09:00"
+   "last_seen_at": "2026-12-29T17:35:44+09:00"
   },
   {
    "campaign_id": "SW-0009",
@@ -762,7 +766,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-29T14:35:40+09:00"
+   "last_seen_at": "2026-12-29T17:35:44+09:00"
   },
   {
    "campaign_id": "SW-0010",
@@ -844,7 +848,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-29T14:35:40+09:00"
+   "last_seen_at": "2026-12-29T17:35:44+09:00"
   },
   {
    "campaign_id": "SW-0011",
@@ -926,7 +930,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-29T14:35:40+09:00"
+   "last_seen_at": "2026-12-29T17:35:44+09:00"
   },
   {
    "campaign_id": "SW-0012",
@@ -1004,7 +1008,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-29T14:35:40+09:00"
+   "last_seen_at": "2026-12-29T17:35:44+09:00"
   },
   {
    "campaign_id": "SW-0013",
@@ -1087,7 +1091,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-29T14:35:40+09:00"
+   "last_seen_at": "2026-12-29T17:35:44+09:00"
   },
   {
    "campaign_id": "SW-0014",
@@ -1167,7 +1171,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-21T12:36:01+09:00",
-   "last_seen_at": "2026-12-29T14:35:40+09:00"
+   "last_seen_at": "2026-12-29T17:35:44+09:00"
   },
   {
    "campaign_id": "SW-0015",
@@ -1332,7 +1336,7 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-23T11:35:33+09:00",
-   "last_seen_at": "2026-12-29T14:35:40+09:00"
+   "last_seen_at": "2026-12-29T17:35:44+09:00"
   },
   {
    "campaign_id": "SW-0017",
@@ -1413,13 +1417,13 @@
    "source_terms_status": "READ_ONLY",
    "source_terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "created_at": "2026-12-23T17:35:34+09:00",
-   "last_seen_at": "2026-12-29T14:35:40+09:00"
+   "last_seen_at": "2026-12-29T17:35:44+09:00"
   }
  ],
  "classification": {
   "category_counts": {
-   "ARTICLE_LIBRARY": 14,
-   "EXCLUDED": 2,
+   "ARTICLE_LIBRARY": 15,
+   "EXCLUDED": 1,
    "ARCHIVE": 1
   },
   "method_counts_active": {},
@@ -1437,13 +1441,13 @@
    "terms_url": "https://www.kagome.co.jp/info/siteguide.html",
    "enabled": true,
    "fetch_method": "BROWSER_OPEN",
-   "fetch_attempts_total": 69,
-   "fetch_success_total": 68,
+   "fetch_attempts_total": 70,
+   "fetch_success_total": 69,
    "success_rate_total": 98.6,
    "success_rate_rolling20": null,
    "campaigns_found_total": 0,
-   "last_fetched_at": "2026-12-29T14:35:40+09:00",
-   "last_success_at": "2026-12-29T14:35:40+09:00",
+   "last_fetched_at": "2026-12-29T17:35:44+09:00",
+   "last_success_at": "2026-12-29T17:35:44+09:00",
    "last_error_at": "2026-12-23T15:51:49+09:00",
    "last_error_summary": "The read operation timed out"
   },
@@ -1475,14 +1479,14 @@
    "terms_url": "https://www.suntory.co.jp/group/sbs/terms/",
    "enabled": true,
    "fetch_method": "RSS",
-   "fetch_attempts_total": 69,
+   "fetch_attempts_total": 70,
    "fetch_success_total": 45,
-   "success_rate_total": 65.2,
+   "success_rate_total": 64.3,
    "success_rate_rolling20": null,
    "campaigns_found_total": 1,
-   "last_fetched_at": "2026-12-29T14:35:40+09:00",
+   "last_fetched_at": "2026-12-29T17:35:44+09:00",
    "last_success_at": "2026-12-29T14:35:40+09:00",
-   "last_error_at": "2026-12-29T11:35:42+09:00",
+   "last_error_at": "2026-12-29T17:35:44+09:00",
    "last_error_summary": "HTTP Error 403: Forbidden"
   },
   {
@@ -1494,15 +1498,15 @@
    "terms_url": "https://channel.panasonic.com/jp/terms-of-use",
    "enabled": true,
    "fetch_method": "RSS",
-   "fetch_attempts_total": 69,
+   "fetch_attempts_total": 70,
    "fetch_success_total": 47,
-   "success_rate_total": 68.1,
+   "success_rate_total": 67.1,
    "success_rate_rolling20": null,
    "campaigns_found_total": 1,
-   "last_fetched_at": "2026-12-29T14:35:40+09:00",
+   "last_fetched_at": "2026-12-29T17:35:44+09:00",
    "last_success_at": "2026-12-29T14:35:40+09:00",
-   "last_error_at": "2026-12-29T11:35:42+09:00",
-   "last_error_summary": "Remote end closed connection without response"
+   "last_error_at": "2026-12-29T17:35:44+09:00",
+   "last_error_summary": "HTTP Error 403: Forbidden"
   },
   {
    "source_id": "SRC-0005",
@@ -1513,13 +1517,13 @@
    "terms_url": "https://corporate.jp.sharp/policy-j.html",
    "enabled": true,
    "fetch_method": "RSS",
-   "fetch_attempts_total": 69,
-   "fetch_success_total": 68,
+   "fetch_attempts_total": 70,
+   "fetch_success_total": 69,
    "success_rate_total": 98.6,
    "success_rate_rolling20": null,
    "campaigns_found_total": 1,
-   "last_fetched_at": "2026-12-29T14:35:40+09:00",
-   "last_success_at": "2026-12-29T14:35:40+09:00",
+   "last_fetched_at": "2026-12-29T17:35:44+09:00",
+   "last_success_at": "2026-12-29T17:35:44+09:00",
    "last_error_at": "2026-12-23T15:51:49+09:00",
    "last_error_summary": "The read operation timed out"
   },
@@ -1532,13 +1536,13 @@
    "terms_url": "https://www.shiseido.co.jp/beautykey/term_of_use/",
    "enabled": true,
    "fetch_method": "BROWSER_OPEN",
-   "fetch_attempts_total": 69,
-   "fetch_success_total": 68,
+   "fetch_attempts_total": 70,
+   "fetch_success_total": 69,
    "success_rate_total": 98.6,
    "success_rate_rolling20": null,
    "campaigns_found_total": 0,
-   "last_fetched_at": "2026-12-29T14:35:40+09:00",
-   "last_success_at": "2026-12-29T14:35:40+09:00",
+   "last_fetched_at": "2026-12-29T17:35:44+09:00",
+   "last_success_at": "2026-12-29T17:35:44+09:00",
    "last_error_at": "2026-12-23T15:51:49+09:00",
    "last_error_summary": "The read operation timed out"
   },
@@ -1551,13 +1555,13 @@
    "terms_url": "https://www.kao.com/jp/terms-of-use/",
    "enabled": true,
    "fetch_method": "BROWSER_OPEN",
-   "fetch_attempts_total": 69,
-   "fetch_success_total": 68,
+   "fetch_attempts_total": 70,
+   "fetch_success_total": 69,
    "success_rate_total": 98.6,
    "success_rate_rolling20": null,
    "campaigns_found_total": 0,
-   "last_fetched_at": "2026-12-29T14:35:40+09:00",
-   "last_success_at": "2026-12-29T14:35:40+09:00",
+   "last_fetched_at": "2026-12-29T17:35:44+09:00",
+   "last_success_at": "2026-12-29T17:35:44+09:00",
    "last_error_at": "2026-12-23T15:51:49+09:00",
    "last_error_summary": "The read operation timed out"
   },
@@ -1570,13 +1574,13 @@
    "terms_url": "https://www.sej.co.jp/rule_en.html",
    "enabled": true,
    "fetch_method": "RSS",
-   "fetch_attempts_total": 69,
-   "fetch_success_total": 68,
+   "fetch_attempts_total": 70,
+   "fetch_success_total": 69,
    "success_rate_total": 98.6,
    "success_rate_rolling20": null,
    "campaigns_found_total": 3,
-   "last_fetched_at": "2026-12-29T14:35:40+09:00",
-   "last_success_at": "2026-12-29T14:35:40+09:00",
+   "last_fetched_at": "2026-12-29T17:35:44+09:00",
+   "last_success_at": "2026-12-29T17:35:44+09:00",
    "last_error_at": "2026-12-26T11:35:39+09:00",
    "last_error_summary": "HTTP Error 403: Forbidden"
   },
@@ -1589,13 +1593,13 @@
    "terms_url": "https://www.lawson.co.jp/kiyaku/rule.html",
    "enabled": true,
    "fetch_method": "BROWSER_OPEN",
-   "fetch_attempts_total": 69,
-   "fetch_success_total": 69,
+   "fetch_attempts_total": 70,
+   "fetch_success_total": 70,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 10,
-   "last_fetched_at": "2026-12-29T14:35:40+09:00",
-   "last_success_at": "2026-12-29T14:35:40+09:00",
+   "last_fetched_at": "2026-12-29T17:35:44+09:00",
+   "last_success_at": "2026-12-29T17:35:44+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1665,14 +1669,14 @@
    "terms_url": "https://www.jal.co.jp/jp/ja/footer/policy/",
    "enabled": true,
    "fetch_method": "BROWSER_OPEN",
-   "fetch_attempts_total": 69,
+   "fetch_attempts_total": 70,
    "fetch_success_total": 0,
    "success_rate_total": 0.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 0,
-   "last_fetched_at": "2026-12-29T14:35:40+09:00",
+   "last_fetched_at": "2026-12-29T17:35:44+09:00",
    "last_success_at": null,
-   "last_error_at": "2026-12-29T14:35:40+09:00",
+   "last_error_at": "2026-12-29T17:35:44+09:00",
    "last_error_summary": "HTTP Error 403: Forbidden"
   },
   {
@@ -1684,13 +1688,13 @@
    "terms_url": "https://www.nintendo.com/jp/about_hp.html",
    "enabled": true,
    "fetch_method": "RSS",
-   "fetch_attempts_total": 69,
-   "fetch_success_total": 69,
+   "fetch_attempts_total": 70,
+   "fetch_success_total": 70,
    "success_rate_total": 100.0,
    "success_rate_rolling20": null,
    "campaigns_found_total": 1,
-   "last_fetched_at": "2026-12-29T14:35:40+09:00",
-   "last_success_at": "2026-12-29T14:35:40+09:00",
+   "last_fetched_at": "2026-12-29T17:35:44+09:00",
+   "last_success_at": "2026-12-29T17:35:44+09:00",
    "last_error_at": null,
    "last_error_summary": null
   },
@@ -1734,11 +1738,11 @@
   }
  ],
  "token_metrics": {
-  "generated_at": "2026-12-29T14:36:07+09:00",
+  "generated_at": "2026-12-29T17:36:10+09:00",
   "date": "2026-12-29",
   "ai_calls": 0,
   "ai_analyzed_count": 0,
-  "rule_based_count": 32,
+  "rule_based_count": 31,
   "ai_skipped_count": 49,
   "estimated_tokens": 0,
   "measured_tokens": null,
@@ -1809,11 +1813,11 @@
     "date": "2026-12-29",
     "ai_calls": 0,
     "ai_analyzed_count": 0,
-    "rule_based_count": 161,
-    "ai_skipped_count": 240,
+    "rule_based_count": 192,
+    "ai_skipped_count": 289,
     "estimated_tokens": 0,
     "measured_tokens": null,
-    "runs": 25
+    "runs": 30
    }
   ]
  },
@@ -1822,45 +1826,45 @@
   "expires_at": "2027-12-21"
  },
  "ops_metrics": {
-  "updated_at": "2026-12-29T14:37:23+09:00",
+  "updated_at": "2026-12-29T17:37:28+09:00",
   "last_cycle": {
    "type": "cycle",
-   "run_id": "cyc-20261229T143540-5a0204",
+   "run_id": "cyc-20261229T173544-37b94f",
    "status": "partial",
    "interrupted": false,
-   "started_at": "2026-12-29T14:35:40+09:00",
-   "ended_at": "2026-12-29T14:37:23+09:00",
-   "duration_sec": 103.765,
+   "started_at": "2026-12-29T17:35:44+09:00",
+   "ended_at": "2026-12-29T17:37:28+09:00",
+   "duration_sec": 104.263,
    "stages": {
     "discovery": {
      "status": "partial",
-     "duration_sec": 15.61,
-     "ended_at": "2026-12-29T14:35:55+09:00"
+     "duration_sec": 16.776,
+     "ended_at": "2026-12-29T17:36:01+09:00"
     },
     "ocr": {
      "status": "ok",
-     "duration_sec": 0.66,
-     "ended_at": "2026-12-29T14:36:00+09:00"
+     "duration_sec": 1.083,
+     "ended_at": "2026-12-29T17:36:05+09:00"
     },
     "enrich": {
      "status": "partial",
-     "duration_sec": 1.299,
-     "ended_at": "2026-12-29T14:36:00+09:00"
+     "duration_sec": 2.081,
+     "ended_at": "2026-12-29T17:36:05+09:00"
     },
     "intelligence": {
      "status": "ok",
-     "duration_sec": 0.109,
-     "ended_at": "2026-12-29T14:36:07+09:00"
+     "duration_sec": 0.179,
+     "ended_at": "2026-12-29T17:36:08+09:00"
     },
     "classify": {
      "status": "ok",
-     "duration_sec": 66.372,
-     "ended_at": "2026-12-29T14:37:14+09:00"
+     "duration_sec": 71.317,
+     "ended_at": "2026-12-29T17:37:21+09:00"
     },
     "export": {
      "status": "ok",
-     "duration_sec": 0.067,
-     "ended_at": "2026-12-29T14:37:23+09:00"
+     "duration_sec": 0.102,
+     "ended_at": "2026-12-29T17:37:28+09:00"
     }
    }
   },
@@ -1874,9 +1878,9 @@
    "failure_rate_pct": 0.0
   },
   "last7d": {
-   "cycles": 49,
+   "cycles": 50,
    "ok": 0,
-   "partial": 49,
+   "partial": 50,
    "failed": 0,
    "skipped": 0,
    "success_rate_pct": 100.0,
@@ -1894,17 +1898,17 @@
    {
     "source_id": "SRC-0003",
     "attempts": 30,
-    "success": 19,
-    "failure": 11,
-    "http_403": 11,
+    "success": 18,
+    "failure": 12,
+    "http_403": 12,
     "source_name": "サントリー 公式サイト"
    },
    {
     "source_id": "SRC-0004",
     "attempts": 30,
-    "success": 20,
-    "failure": 10,
-    "http_403": 9,
+    "success": 19,
+    "failure": 11,
+    "http_403": 10,
     "source_name": "パナソニック 公式サイト"
    },
    {
@@ -1976,7 +1980,7 @@
    "icon": "assets/agent-analyst.png",
    "status": "done",
    "status_icon": "assets/agent-done.png",
-   "last_run_at": "2026-12-29T14:36:07+09:00",
+   "last_run_at": "2026-12-29T17:36:08+09:00",
    "processed": 17,
    "has_error": false,
    "summary": "累計17件・今日の新着0件・確認待ち0件"
@@ -1988,10 +1992,10 @@
    "icon": "assets/agent-searcher.png",
    "status": "error",
    "status_icon": "assets/agent-error.png",
-   "last_run_at": "2026-12-29T14:35:40+09:00",
+   "last_run_at": "2026-12-29T17:35:44+09:00",
    "processed": 0,
    "has_error": true,
-   "summary": "新規0件・重複15件・巡回10件・エラー1件"
+   "summary": "新規0件・重複14件・巡回10件・エラー3件"
   },
   {
    "role_id": "thinker",
@@ -2000,7 +2004,7 @@
    "icon": "assets/agent-thinker.png",
    "status": "done",
    "status_icon": "assets/agent-done.png",
-   "last_run_at": "2026-12-29T14:36:07+09:00",
+   "last_run_at": "2026-12-29T17:36:08+09:00",
    "processed": 17,
    "has_error": false,
    "summary": "判定17件（変更なしスキップ17件）・要確認16件"
@@ -2012,7 +2016,7 @@
    "icon": "assets/agent-checker.png",
    "status": "error",
    "status_icon": "assets/agent-error.png",
-   "last_run_at": "2026-12-29T14:35:58+09:00",
+   "last_run_at": "2026-12-29T17:36:03+09:00",
    "processed": 17,
    "has_error": true,
    "summary": "処理17件・抽出0件・変更なしスキップ16件・取得エラー1件"
@@ -2024,10 +2028,10 @@
    "icon": "assets/agent-writer.png",
    "status": "done",
    "status_icon": "assets/agent-done.png",
-   "last_run_at": "2026-12-29T14:35:40+09:00",
+   "last_run_at": "2026-12-29T17:35:44+09:00",
    "processed": 14,
    "has_error": false,
-   "summary": "バックアップ14世代（最新: 2026-12-29_1435）・エラー記録193件"
+   "summary": "バックアップ14世代（最新: 2026-12-29_1735）・エラー記録197件"
   }
  ]
 }
